@@ -24,14 +24,17 @@ Funziona nel browser, su computer, tablet e telefono. Non c'è niente da install
 
 ## Come funziona
 
-- Ogni lavoro è una storia comica a capitoli. I numeri cambiano a ogni partita, tranne nella storia di zio Gino.
-- Un errore ha conseguenze buffe e rimediabili. Non ci sono conti alla rovescia.
+- **Il turno di oggi**: cinque clienti da cinque lavori diversi. Ogni turno finito aggiunge un pezzo al ristorante di Ernesto. Dopo cinque turni la cucina chiude, ma chi vuole può continuare.
+- **Ripassi**: ogni prova torna da sola dopo 1, 3, 7, 16 e 35 giorni. Se non riesce, torna il giorno dopo.
+- **Gradi**: in ogni lavoro ci sono cinque gradi, con numeri via via più difficili. Per salire servono 8 richieste riuscite in almeno 3 giorni diversi. Non si scende mai.
+- **Domande sempre nuove**: i numeri nascono dall'ora di apertura e l'app ricorda le domande già fatte per non riproporle.
+- **Storie**: ogni lavoro ha la sua storia comica a capitoli.
+- Un errore ha conseguenze buffe e rimediabili. Non ci sono conti alla rovescia e saltare un giorno non fa perdere niente.
 - Gli indizi sono sempre disponibili. Dopo tre errori compare la soluzione passo per passo.
-- Finita la storia si aprono gli straordinari, con richieste sempre nuove (non per zio Gino).
 
 ## Dati
 
-I progressi restano nel browser di chi gioca. L'app non invia dati a nessuno. Il pulsante «Progressi» mostra le risposte giuste sul totale dei tentativi: serve a chi accompagna, non è un voto.
+I progressi restano nel browser di chi gioca. L'app non invia dati a nessuno. Il pulsante «Progressi» serve a chi accompagna: mostra che cosa è solido, che cosa va ripreso e i minuti degli ultimi sette giorni. Da lì si crea anche il codice per spostare i progressi su un altro dispositivo.
 
 ## Per chi modifica
 
