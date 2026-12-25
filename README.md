@@ -34,7 +34,7 @@ Funziona nel browser, su computer, tablet e telefono. Non c'è niente da install
 
 ## Lezione
 
-Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Tredici argomenti, 93 gradini in tutto:
+Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Quindici argomenti, 121 gradini in tutto:
 
 | Sigla | Argomento | Gradini |
 |---|---|---|
@@ -43,6 +43,8 @@ Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo
 | PER | Percentuali | 8 |
 | PRO | Proporzioni | 7 |
 | GEO | Geometria | 8 |
+| FIG | Perimetri e aree | 14 |
+| SOL | Solidi | 14 |
 | NEG | Numeri negativi | 7 |
 | ORE | Orari e durate | 6 |
 | DAT | Dati e medie | 6 |
@@ -128,6 +130,18 @@ Quattro argomenti, 53 gradini.
 - In molti gradini si risponde toccando la circonferenza. Quando le soluzioni sono più di una, si toccano tutte.
 - La calcolatrice non serve: seno, coseno e tangente sono scritti nella domanda, arrotondati a un decimale. Con una calcolatrice vera i risultati sono un po' diversi.
 
+### Superiori, blocco 6: geometria
+
+Cinque argomenti, 53 gradini. Le figure sono disegnate con le misure dell'esercizio. Dove serve, il risultato si scrive come k · π.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| TEO | Angoli, triangoli, teoremi | 4 | 11 |
+| SIM | Figure simili | 3 | 9 |
+| CRF | Circonferenza e cerchio | 3 | 11 |
+| ARE | Perimetri e aree | 4 | 10 |
+| VOL | Solidi: superfici e volumi | 4 | 12 |
+
 ### Superiori: la storia «Interno X»
 
 Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
@@ -149,7 +163,7 @@ Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, s
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`, quella prima della geometria nel ramo `superiori-blocco-5`.
 
 ## Dati
 
