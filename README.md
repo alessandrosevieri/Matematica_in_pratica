@@ -65,6 +65,18 @@ Si sceglie con il pulsante Medie/Superiori. Sei argomenti divisi in sottolezioni
 | SCO | Scomposizione | 5 | 16 |
 | FRG | Frazioni algebriche | 5 | 14 |
 
+### Superiori, blocco 2: equazioni e disequazioni
+
+Cinque argomenti, 64 gradini.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| EQL | Equazioni di primo grado | 5 | 14 |
+| EQF | Equazioni fratte e formule | 3 | 11 |
+| PRQ | Problemi con le equazioni | 5 | 12 |
+| DSQ | Disequazioni | 5 | 13 |
+| SIS | Sistemi di equazioni | 5 | 14 |
+
 Le risposte con le lettere si scrivono con la tastiera a schermo o con quella del computer: `x^2`, `x2` e `x²` sono la stessa cosa.
 
 ### Come funziona
@@ -84,7 +96,7 @@ Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegn
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`.
 
 ## Dati
 
