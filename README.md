@@ -99,6 +99,21 @@ Cinque argomenti, 64 gradini.
 
 In alcuni gradini si risponde toccando il piano: un tocco per un punto, due per una retta. Le frecce servono per aggiustare, o per chi usa la tastiera.
 
+### Superiori, blocco 4: radici, secondo grado, parabola
+
+Quattro argomenti, 57 gradini.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| RAD | Radicali | 4 | 16 |
+| EQ2 | Equazioni di secondo grado | 5 | 17 |
+| PAR | La parabola | 5 | 14 |
+| DS2 | Disequazioni di secondo grado | 4 | 10 |
+
+- La tastiera ha il tasto della radice. Sotto la casella compare «Leggo», che mostra come l'app ha capito la risposta.
+- Un risultato giusto ma non semplificato non vale come errore: l'app chiede di semplificare.
+- La parabola si disegna con due tocchi: il vertice e un altro punto.
+
 ### Superiori: la storia «Interno X»
 
 Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
@@ -120,7 +135,7 @@ Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, s
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`.
 
 ## Dati
 
