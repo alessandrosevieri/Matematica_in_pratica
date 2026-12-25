@@ -114,6 +114,20 @@ Quattro argomenti, 57 gradini.
 - Un risultato giusto ma non semplificato non vale come errore: l'app chiede di semplificare.
 - La parabola si disegna con due tocchi: il vertice e un altro punto.
 
+### Superiori, blocco 5: trigonometria
+
+Quattro argomenti, 53 gradini.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| TRG | Triangoli rettangoli | 5 | 15 |
+| CIR | Angoli e circonferenza | 4 | 14 |
+| GON | Formule, onde, equazioni | 4 | 14 |
+| TQU | Triangoli qualsiasi | 3 | 10 |
+
+- In molti gradini si risponde toccando la circonferenza. Quando le soluzioni sono più di una, si toccano tutte.
+- La calcolatrice non serve: seno, coseno e tangente sono scritti nella domanda, arrotondati a un decimale. Con una calcolatrice vera i risultati sono un po' diversi.
+
 ### Superiori: la storia «Interno X»
 
 Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
@@ -135,7 +149,7 @@ Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, s
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`.
 
 ## Dati
 
