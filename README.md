@@ -52,6 +52,23 @@ Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo
 | MIS | Unità di misura | 6 |
 | PBL | Problemi a più passaggi | 6 |
 
+### Superiori, blocco 1: calcolo con le lettere
+
+Si sceglie con il pulsante Medie/Superiori. Sei argomenti divisi in sottolezioni, 93 gradini.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| POT | Potenze e notazione scientifica | 5 | 18 |
+| MON | Monomi | 5 | 15 |
+| POL | Polinomi | 5 | 17 |
+| PNO | Prodotti notevoli | 4 | 13 |
+| SCO | Scomposizione | 5 | 16 |
+| FRG | Frazioni algebriche | 5 | 14 |
+
+Le risposte con le lettere si scrivono con la tastiera a schermo o con quella del computer: `x^2`, `x2` e `x²` sono la stessa cosa.
+
+### Come funziona
+
 Ogni gradino ha tre difficoltà e cinque fasi: da dove partiamo, capire, insieme, da solo, correggi Ernesto.
 
 Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. 
@@ -67,7 +84,7 @@ Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegn
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`.
 
 ## Dati
 
@@ -75,4 +92,4 @@ I progressi restano nel browser di chi gioca. L'app non invia dati a nessuno. Il
 
 ## Per chi modifica
 
-Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR` (frazioni) e `LEZ` (gli altri), la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
+Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR` (frazioni) e `LEZ` (gli altri; quelli con `liv:'sup'` sono delle superiori), la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
