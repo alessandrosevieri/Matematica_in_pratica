@@ -32,9 +32,27 @@ Funziona nel browser, su computer, tablet e telefono. Non c'è niente da install
 - Un errore ha conseguenze buffe e rimediabili. Non ci sono conti alla rovescia e saltare un giorno non fa perdere niente.
 - Gli indizi sono sempre disponibili. Dopo tre errori compare la soluzione passo per passo.
 
-## Lezione (in prova: frazioni)
+## Lezione
 
-Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Undici gradini, dal riconoscere una frazione ai problemi, e cinque fasi: da dove partiamo, capire, insieme, da solo, correggi Ernesto.
+Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Tredici argomenti, 93 gradini in tutto:
+
+| Sigla | Argomento | Gradini |
+|---|---|---|
+| FRA | Frazioni | 11 |
+| DEC | Decimali e denaro | 7 |
+| PER | Percentuali | 8 |
+| PRO | Proporzioni | 7 |
+| GEO | Geometria | 8 |
+| NEG | Numeri negativi | 7 |
+| ORE | Orari e durate | 6 |
+| DAT | Dati e medie | 6 |
+| PRB | Probabilità | 6 |
+| EQU | Equazioni | 6 |
+| MUL | Multipli, divisori, potenze | 9 |
+| MIS | Unità di misura | 6 |
+| PBL | Problemi a più passaggi | 6 |
+
+Ogni gradino ha tre difficoltà e cinque fasi: da dove partiamo, capire, insieme, da solo, correggi Ernesto.
 
 Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. 
 
@@ -42,14 +60,14 @@ Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegn
 
 | Codice | Comincia con | A cosa serve |
 |---|---|---|
-| Compiti | `FRA-C` | Chi insegna lo manda al ragazzo, che lo scrive in Lezione, «Ho un codice» |
-| Ritorno | `FRA-R` | Il ragazzo lo manda a chi insegna, che lo incolla in Comandi, Compiti: il riassunto entra nel diario |
-| Serie | `FRA-` e un numero | Mostra gli stessi esercizi su un altro schermo |
+| Compiti | sigla e `C`, per esempio `FRA-C-4-8` o `FRA-C-8-GEO-2` | Chi insegna lo manda al ragazzo, che lo scrive in Lezione, «Ho un codice» |
+| Ritorno | sigla e `R` | Il ragazzo lo manda a chi insegna, che lo incolla in Comandi, Compiti: il riassunto entra nel diario |
+| Serie | sigla e un numero | Mostra gli stessi esercizi su un altro schermo |
 | Progressi | `MIP1` | Sposta tutto su un altro dispositivo, sostituendo quello che c'è |
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`.
 
 ## Dati
 
@@ -57,4 +75,4 @@ I progressi restano nel browser di chi gioca. L'app non invia dati a nessuno. Il
 
 ## Per chi modifica
 
-Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR`, la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
+Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR` (frazioni) e `LEZ` (gli altri), la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
