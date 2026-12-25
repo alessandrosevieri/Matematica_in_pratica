@@ -187,6 +187,23 @@
   .stato{width:100%;border-collapse:collapse;margin:12px 0;color:var(--ink);} .stato th{text-align:left;vertical-align:top;padding:8px 10px 8px 0;width:32%;} .stato small{display:block;font-weight:400;color:var(--muted);} .stato td{padding:8px 0;border-bottom:1px solid var(--line);} .stato span{display:inline-block;border-radius:6px;padding:2px 8px;margin:2px;background:#f1f5f9;} .stato .s1{background:#dbeafe;} .stato .s2{background:#fed7aa;} .stato .s3{background:#bbf7d0;}
   .sett{width:100%;text-align:center;table-layout:fixed;color:var(--ink);} .sett b{display:block;} #cod{width:100%;font:.75rem monospace;margin-bottom:8px;} .teacher-panel{font-size:.9rem;} .teacher-panel p{color:var(--ink);}
   @media(prefers-reduced-motion:reduce){ .cade,.ev-hic #palco,.ev-flash #palco,.ev-neve #palco::after{animation:none;} }
+  .plez{display:flex;flex-direction:column;width:100%;text-align:left;font:inherit;color:var(--ink);background:#fff;border:2px solid #1f2937;border-radius:12px;padding:14px 18px;margin-bottom:24px;cursor:pointer;} .plez b{font-size:1.15rem;} .plez:hover{background:#f8fafc;}
+  .lz{font-size:1.08rem;line-height:1.55;} .lzh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;} .lzh span{color:var(--muted);}
+  .fasi{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0 14px;border-bottom:2px solid #1f2937;} .fasi button{font:inherit;font-size:.95rem;border:0;background:none;padding:10px 12px;cursor:pointer;color:#374151;border-radius:8px 8px 0 0;} .fasi [aria-selected=true]{background:#1f2937;color:#fff;font-weight:700;}
+  .foglio{min-height:260px;padding:10px 0;} .foglio p{margin:0 0 14px;} .dom{font-size:1.45rem;line-height:1.9;font-weight:600;} .cons{font-size:1.1rem;} .via{font-size:1.5rem;margin:0 0 10px;} .dice{font-size:1.12rem;min-height:2.6em;}
+  .fr.fz{font-size:1.35em;font-weight:700;margin:0 8px;} .fr.fz span{min-width:1.3em;padding:0 6px;} .buco{display:inline-block;min-width:1.6em;text-align:center;border:2px dashed #64748b;border-radius:8px;line-height:1.5;}
+  .lzv{display:block;width:100%;max-width:580px;max-height:300px;margin:0 0 16px;}
+  .risp{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;font-size:1.2rem;} .risp input,.passi input{font:inherit;font-size:1.4rem;font-weight:700;width:92px;text-align:center;border:2px solid #475569;border-radius:8px;padding:8px;background:#fff;color:var(--ink);} .fr.in{font-size:1rem;gap:6px;} .fr.in input:first-child{margin-bottom:8px;} .fr.in{position:relative;} .fr.in::after{content:'';position:absolute;left:-6px;right:-6px;top:50%;height:3px;margin-top:-1px;background:#1f2937;}
+  .foglio .feedback,.foglio .hint-box{margin:0 0 14px;font-size:1.05rem;}
+  .segni{display:flex;gap:10px;} .segni button{font:inherit;font-size:1.8rem;font-weight:700;width:72px;height:64px;border:2px solid #475569;border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;} .segni [aria-pressed=true]{background:#1f2937;color:#fff;}
+  .passi{padding-left:26px;margin:0 0 16px;} .passi li{margin-bottom:12px;font-size:1.15rem;} .passi input{font-size:1.15rem;padding:5px;} .passi .rev{border-color:#ea580c;background:#fff7ed;} .passi b{font-size:1.25rem;}
+  .mfs{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:10px;} .mf{border:1px solid var(--line);border-top:6px solid var(--c);border-radius:8px;padding:10px 14px;display:flex;flex-direction:column;align-items:center;gap:6px;} .mf i{width:100%;height:3px;background:#1f2937;} .passo{display:flex;align-items:center;gap:8px;} .passo button{font:inherit;font-size:1.3rem;width:46px;height:46px;border:1px solid #64748b;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer;} .passo output{font-size:1.5rem;font-weight:800;min-width:44px;text-align:center;}
+  .tov{background:#fffdf5;border:1px dashed #a8a29e;border-radius:4px;padding:18px 20px;margin-bottom:16px;box-shadow:0 2px 6px #0002;} .tov button{display:block;width:100%;text-align:left;font:inherit;font-size:1.2rem;line-height:1.9;background:none;border:2px solid transparent;border-radius:8px;padding:4px 10px;cursor:pointer;color:var(--ink);} .tov button:hover{border-color:#94a3b8;} .tov .err{border-color:#dc2626;background:#fef2f2;}
+  .dots .mezzo{background:#fdba74;}
+  .prof{border-top:2px dashed #94a3b8;margin-top:20px;padding-top:10px;font-size:.98rem;} .prof .apri{font:inherit;font-weight:700;background:none;border:0;color:var(--ink);padding:8px 0;cursor:pointer;} .prof>div{background:#f1f5f9;border-radius:10px;padding:14px;} .prof label{display:inline-flex;align-items:center;gap:8px;margin:0 14px 10px 0;flex-wrap:wrap;} .prof select{font:inherit;padding:8px;border-radius:8px;border:1px solid #64748b;background:#fff;color:var(--ink);max-width:100%;} .prof .ck{display:flex;min-height:32px;margin-bottom:2px;flex-wrap:nowrap;} .prof .ck input{width:20px;height:20px;} .blocco{background:#fff;border-radius:8px;padding:12px 14px;margin:8px 0;} .blocco ul{margin:6px 0;padding-left:20px;} .prof details{background:#fff;border-radius:8px;padding:10px 14px;margin:8px 0;} .prof summary{cursor:pointer;font-weight:700;padding:4px 0;} .prof textarea{display:block;width:100%;font:inherit;margin:6px 0 10px;border:1px solid #64748b;border-radius:8px;padding:8px;} .voce{border-top:1px solid var(--line);padding:8px 0;}
+  .num-input.testo{width:min(100%,280px);} #stampa{display:none;}
+  @media(max-width:480px){ .dom{font-size:1.2rem;} .fasi button{padding:9px 8px;font-size:.88rem;} }
+  @media print{ body{background:#fff;padding:0;} body>*{display:none!important;} body>#stampa{display:block!important;font-size:12pt;color:#000;} #stampa ol{columns:2;column-gap:28px;} #stampa li{break-inside:avoid;margin-bottom:22px;line-height:1.9;} #stampa h3{break-after:avoid;} #stampa .lzv{max-width:240px;max-height:110px;margin:4px 0;} #stampa .salto{break-before:page;} #stampa .sol ol{columns:4;} #stampa .sol li{margin-bottom:8px;} #stampa .vuoto{display:inline-block;width:34px;border-bottom:2px solid #000;vertical-align:middle;} #stampa .riga{display:inline-block;width:110px;border-bottom:1px solid #000;} *{-webkit-print-color-adjust:exact;print-color-adjust:exact;} }
 </style>
 </head>
 <body>
@@ -1308,6 +1325,7 @@ const oggi=()=>{ const d=new Date(); return Math.floor((d-d.getTimezoneOffset()*
 const mem=(j,c)=>state.mem[j+c]||(state.mem[j+c]={b:0,due:null,ok:0,ko:0,seen:[],res:[]});
 const rank=j=>state.rank[j]||(state.rank[j]={L:0,p:0,g:[]});
 function genRound(j,c,n){
+  if(j==='lez') return lezRound(c);
   const ch=TOPICS.find(t=>t.id===j).sim.chapters[c], m=mem(j,c), seen=new Set(m.seen); LV=rank(j).L; let best=null;
   for(let k=0;k<160;k++){ const r=ch.make(n), f=firma(r), e=esito(r), old=seen.has(f), rep=e!==null&&m.res.includes(e);
     if(!old&&(!rep||k>90)){ best=[r,f,e]; break; }
@@ -1321,7 +1339,7 @@ const PROMO=['','Il capo ha chiesto chi sei. Poi ti ha dato le chiavi.','Ora i c
 const SERVE=8, GIORNI=3;
 function tempo(){ const t=Date.now(), g=state.days[oggi()]||(state.days[oggi()]={t:0,c:0,s:0}); if(tempo.l) g.s+=Math.min(90,Math.max(0,(t-tempo.l)/1000)); tempo.l=t; return g; }
 function ricorda(j,c,r){ // chiamata quando una richiesta è risolta
-  const m=mem(j,c), k=rank(j), d=oggi(), g=tempo(); g.c++; m.ok++;
+  const m=mem(j,c), k=j==='lez'?{L:4}:rank(j), d=oggi(), g=tempo(); g.c++; m.ok++; if(j==='lez'&&r.tries>0) m.ok=Math.max(0,m.ok-1);
   if(r.tries===0){ if(m.due===null||d>=m.due){ m.b=Math.min(5,m.b+1); m.due=d+PAUSE[m.b]; } } else if(r.tries===1) m.due=d+1; else { m.b=0; m.due=d+1; m.ko++; }
   if(r.tries<=1&&k.L<4){ k.p++; if(!k.g.includes(d)) k.g.push(d); if(k.p>=SERVE&&k.g.length>=GIORNI){ k.L++; k.p=0; k.g=[]; return PROMO[k.L]; } }
   return '';
@@ -1343,6 +1361,7 @@ const EVENTI=[
 const UNITA=()=>TOPICS.filter(t=>t.sim).flatMap(t=>t.sim.chapters.map((_,c)=>[t.id,c]));
 function componi(){
   const d=oggi(), all=UNITA(), M=u=>state.mem[u[0]+u[1]], noto=u=>M(u)&&M(u).due!==null, out=[], has=u=>out.some(o=>o[0]===u[0]&&o[1]===u[1]), jobs=j=>out.filter(o=>o[0]===j).length;
+  if(LZ().comp.length){ const L=shuf(LZ().comp).sort((a,b)=>mem('lez',a).ok-mem('lez',b).ok); out.push(['lez',L[0]]); if(L.length>1) out.push(['lez',L[1]]); }
   const add=(L,n)=>{ for(const u of L){ if(n<=0||out.length>=5) return; if(!has(u)&&jobs(u[0])<1){ out.push(u); n--; } } };
   add(shuf(all.filter(u=>noto(u)&&M(u).due<=d)).sort((a,b)=>M(a).due-M(b).due),3);            // da riprendere
   add(shuf(all.filter(u=>noto(u)&&M(u).b<3&&M(u).due>d)).sort((a,b)=>M(a).b-M(b).b),1);        // in corso
@@ -1350,7 +1369,7 @@ function componi(){
   const c0=nuove.length?nuove[0][1]:0; add([...shuf(nuove.filter(u=>u[1]===c0)),...nuove],out.length<3?4-out.length:1); // qualcosa di nuovo
   add(shuf(all.filter(u=>noto(u)&&M(u).b>=2)).sort((a,b)=>M(b).b-M(a).b),1);                     // una facile per chiudere
   add(shuf(all.filter(noto)),5); add(shuf(nuove),5); add(shuf(all),5);
-  return out;
+  return out.length>1&&out[1][0]==='lez'?[out[2],out[0],out[3],out[1],...out.slice(4)].filter(Boolean):out;
 }
 const TURNO={id:'turno',job:'Turno di oggi',title:'Turno di oggi'};
 function apriTurno(){ state.currentTopic='turno'; if(!state.sim.turno||state.sim.turno.phase==='fine'){ let e; do e=ri(0,EVENTI.length-1); while(e===state.ultimoEvento); state.ultimoEvento=e; state.sim.turno={q:componi(),i:0,ev:e,phase:'apre',queue:0,flags:[],round:null}; } drawTurno(); sceneEl.scrollIntoView({block:'start'}); }
@@ -1360,9 +1379,9 @@ function drawTurno(){
   else if(st.phase==='fine'){ const n=state.pezzi, P=PEZZI[(n-1)%PEZZI.length]; b=`${lineHTML(['n',E[3]])}${locale(true)}<p class="nuovo"><b>${P[0]}.</b> ${P[1]}</p>
      <div class="row">${g.t<5?'<button class="action" onclick="apriTurno()">Un altro turno</button><button class="secondary" onclick="renderHome()">Per oggi basta</button>':'<button class="action" onclick="renderHome()">Chiudi la cucina</button><button class="secondary" onclick="apriTurno()">Ancora uno, piano</button>'}</div>
      <p class="mini">${g.t<5?`Turni di oggi: ${g.t}. A 5 la cucina chiude.`:'La cucina è chiusa. Ernesto dorme in piedi, con i piatti in mano. Domani c\'è un pezzo nuovo da montare.'}</p>`; }
-  else { if(!st.round){ const [j,c]=st.q[st.i]; st.job=j; st.ch=c; st.round=genRound(j,c,ri(0,TOPICS.find(t=>t.id===j).sim.chapters[c].rounds-1)); const r=st.round; if(E[4]&&r.who!=='spot'&&!r.wants) r.who=E[4]; }
+  else { if(!st.round){ const [j,c]=st.q[st.i]; st.job=j; st.ch=c; st.round=genRound(j,c,ri(0,topicOf(j).sim.chapters[c].rounds-1)); const r=st.round; if(E[4]&&r.kind!=='spot'&&r.who!=='spot'&&!r.wants) r.who=E[4]; }
     b='<div id="stage"></div><div id="palco"></div><div id="talk"></div><div id="panel"></div>'; }
-  const job=TOPICS.find(t=>t.id===st.job);
+  const job=topicOf(st.job);
   sceneEl.innerHTML=`<button class="back-btn" onclick="renderHome()">&larr; Torna alla piazza</button><div class="dots">${st.q.map((_,i)=>`<i class="${st.phase==='fine'||i<st.i?'on':i===st.i&&st.phase!=='apre'?'now':''}"></i>`).join('')}</div>
    <h2 class="ep-title">${E[0]}</h2><div class="progress-label">${st.round&&['play','won'].includes(st.phase)?`${job.job}: ${job.title}. Cliente ${st.i+1} di 5`:'Cinque clienti, cinque lavori diversi'}</div><div class="beat ev-${E[2]}">${b}</div>`;
   if(st.phase==='play'||st.phase==='won'){ paint(); palcoMount(); } renderFooter();
@@ -1418,10 +1437,10 @@ function renderTeacher(){
   box.innerHTML=`<table class="sett"><tr>${sett}</tr></table><table class="stato">${righe}</table><p>«Solida» vuol dire riuscita al primo colpo almeno 3 volte, in giorni diversi. Ogni prova torna da sola dopo 1, 3, 7, 16 e 35 giorni. Per salire di grado servono ${SERVE} richieste riuscite in almeno ${GIORNI} giorni.</p>
   <p><b>Cambiare dispositivo.</b> Copia il codice qui e incollalo nell'app sull'altro dispositivo.</p><textarea id="cod" rows="3" aria-label="Codice dei progressi"></textarea><div class="row"><button class="secondary" onclick="esporta()">Crea il codice</button><button class="secondary" onclick="importa()">Usa il codice incollato</button></div><p id="codmsg" role="status"></p>`;
 }
-const pacco=()=>({a:{},b:state.stickers,c:state.skills,d:state.storyData,e:state.sim,f:state.piatti,g:state.mem,h:state.rank,i:state.days,l:state.pezzi,m:state.ultimoEvento});
+const pacco=()=>({a:{},b:state.stickers,c:state.skills,d:state.storyData,e:state.sim,f:state.piatti,g:state.mem,h:state.rank,i:state.days,l:state.pezzi,m:state.ultimoEvento,n:state.lez});
 function esporta(){ save(); const t=document.getElementById('cod'), p=pacco(); t.value='MIP1.'+btoa(unescape(encodeURIComponent(JSON.stringify(p)))); t.select(); const m=x=>document.getElementById('codmsg').textContent=x; try{ navigator.clipboard.writeText(t.value).then(()=>m('Codice copiato.'),()=>m('Codice pronto: è selezionato, copialo.')); }catch(e){ m('Codice pronto: è selezionato, copialo.'); } }
 function importa(){ const m=x=>{const e=document.getElementById('codmsg'); if(e) e.textContent=x;}; try{ const s=document.getElementById('cod').value.trim(); if(!s.startsWith('MIP1.')) throw 0; const o=JSON.parse(decodeURIComponent(escape(atob(s.slice(5))))); if(!o.g||!o.h||!o.c) throw 0; if(!confirm('I progressi di questo dispositivo saranno sostituiti. Continuo?')) return; metti(o); save(); renderHome(); renderTeacher(); m('Progressi caricati.'); }catch(e){ m('Questo codice non è completo. Copialo di nuovo per intero.'); } }
-function metti(o){ state.stickers=o.b||[]; Object.assign(state.skills,o.c); state.storyData=o.d||{}; state.sim=o.e||{}; state.piatti=o.f||5; state.mem=o.g||{}; state.rank=o.h||{}; state.days=o.i||{}; state.pezzi=o.l||0; state.ultimoEvento=o.m; }
+function metti(o){ state.stickers=o.b||[]; Object.assign(state.skills,o.c); state.storyData=o.d||{}; state.sim=o.e||{}; state.piatti=o.f||5; state.mem=o.g||{}; state.rank=o.h||{}; state.days=o.i||{}; state.pezzi=o.l||0; state.ultimoEvento=o.m; state.lez=o.n||null; }
 /* ---- zio Gino: numeri nuovi a ogni partita ---- */
 const E2=v=>v.toFixed(2).replace('.',',').replace(',00','')+' €', r2=x=>Math.round(x*100)/100;
 function ginoNumeri(){
@@ -1475,6 +1494,205 @@ function ginoEpisodi(st){ if(!st.v) st.v=ginoNumeri(); if(GC.v===st.v) return GC
   const fix=t=>{ for(const k in sost) t=t.split(k).join(sost[k]); return t; }, L=a=>a.map(l=>[l[0],fix(l[1]),l[2]]);
   GC={v,e:GINO.episodes.map((e,i)=>({...e,intro:e.intro.map(L),outro:e.outro.map(L),guaio:{...e.guaio,...G[i],lines:L(e.guaio.lines),end:L(e.guaio.end)},steps:e.steps.map((s,k)=>({...s,...P[i][k]}))}))}; return GC.e; }
 
+/* ======================= LEZIONE: FRAZIONI ======================= */
+/* Ogni gradino genera esercizi (l = 1, 2, 3 di difficoltà). a = risposta, passi = [testo, numero], err = errori tipici riconosciuti,
+   ern = conti sbagliati di Ernesto: righe, e indice della riga con l'errore. */
+const F=(n,d)=>`<span class="fr fz" role="text" aria-label="${n} fratto ${d}"><span>${n}</span><span>${d}</span></span>`;
+const pr=(max,min=2)=>{ let n,d; do{ d=ri(min,max); n=ri(1,d-1); }while(gcd(n,d)>1); return [n,d]; };
+const ERR={
+  bianche:['Ha contato le parti bianche','Guarda bene quali parti ti chiede la domanda: quelle colorate.'],
+  parti:['Confronta colorate e bianche, non colorate e totale','Sotto la linea vanno tutte le parti, colorate e bianche insieme.'],
+  capovolta:['Scambia numeratore e denominatore','Le parti in tutto vanno sotto la linea, quelle prese sopra.'],
+  linea:['Conta tutte le tacche, anche oltre l\'uno','Conta in quante parti è diviso il pezzo da 0 a 1: quello è il denominatore.'],
+  interi:['Somma l\'intero al numeratore','Un intero vale tante parti quante ne dice il denominatore.'],
+  additivo:['Aggiunge lo stesso numero sopra e sotto','Per avere una frazione che vale uguale si moltiplica, non si aggiunge.'],
+  parziale:['Semplifica, ma si ferma prima','Va bene, ma si può semplificare ancora: c\'è un altro numero che divide sopra e sotto.'],
+  sottrae:['Toglie lo stesso numero sopra e sotto','Per semplificare si divide sopra e sotto per lo stesso numero.'],
+  denominatore:['Pensa che un denominatore grande dia una frazione grande','Se dividi in più parti, ogni parte è più piccola.'],
+  confronto:['Confronta i numeri senza renderli confrontabili','Prova a trasformarle in frazioni con lo stesso denominatore.'],
+  solodiviso:['Divide, ma dimentica di moltiplicare per il numeratore','Hai trovato quanto vale una parte sola. Quante parti servono?'],
+  dividesopra:['Divide per il numeratore','I gruppi uguali li dice il numero sotto la linea.'],
+  sommaden:['Opera anche sui denominatori','Il denominatore dice quanto sono grandi i pezzi: non si somma e non si sottrae.'],
+  numeratori:['Trova il denominatore comune, ma non cambia i numeratori','Se cambi il denominatore, deve cambiare anche il numeratore.'],
+  ancheden:['Moltiplica anche il denominatore per l\'intero','Se prendi più pezzi, i pezzi restano grandi uguale.'],
+  croce:['Moltiplica in croce','Nella moltiplicazione si va dritti: sopra per sopra, sotto per sotto.'],
+  somma:['Somma invece di moltiplicare','Il segno è per, non più.'],
+  noncapovolta:['Moltiplica senza capovolgere la seconda','Dividere per una frazione è come moltiplicare per la stessa frazione capovolta.'],
+  prima:['Capovolge la prima frazione','Si capovolge la seconda, quella per cui dividi.'],
+  usato:['Si ferma a un passaggio intermedio','Rileggi la domanda: ti chiede proprio questo numero?'],
+  diretto:['Calcola la frazione del numero dato, invece di risalire al totale','Il numero che conosci è già una parte. Quanto vale una parte sola?'],
+  altro:['Errore non riconosciuto','Riguarda il disegno, oppure chiedi un indizio.']
+};
+const NOMI=['Tino','Gemma','Kevin','Adele','Walter','Nives','Lia'];
+const GR=[
+ { t:'Riconoscere una frazione', m:'barre', d:['In quante parti uguali è divisa la barra? Se le parti non fossero uguali, varrebbe lo stesso?','Che cosa cambia se aumenti solo il numero sotto?','Mi fai vedere una frazione che vale quasi zero? E una che vale quasi uno?'], prova:'Costruisci 3/5. Poi cambia un solo numero e fai diventare la barra più corta.',
+   gen(l){ let d=ri(l<2?2:3,[6,9,12][l-1]),n=ri(1,d-1); return {q:'Che frazione è colorata?',k:'frac',a:[n,d],vis:[l<2?'barra':pick(l<3?['barra','torta']:['torta','punti','barra']),n,d],obb:1,passi:[['Parti uguali in tutto',d],['Parti colorate',n]],
+     err:[['parti',[n,d-n]],['capovolta',[d,n]],['bianche',[d-n,d]]],ern:n===d-n?null:[[`Colorate: ${n}`,`Bianche: ${d-n}`,`Quindi la frazione è ${F(n,d-n)}`],2]}; } },
+ { t:'Frazioni più grandi di uno', m:'barre', d:['Quante barre intere riempi con 7 quarti?','Che numero ha sopra una frazione che vale esattamente uno?','Perché 5/4 è più di 1?'], prova:'Fai crescere il numero sopra finché la barra supera un intero. Quanto avanza?',
+   gen(l){ const d=ri(2,[5,8,10][l-1]),w=ri(1,l<3?2:5),n=ri(1,d-1),N=w*d+n;
+     if(l===1){ const m=rnd()<.5?n:d+n; return {q:'Che frazione indica la freccia?',k:'frac',a:[m,d],vis:['linea',m,d],passi:[['Parti uguali tra 0 e 1',d],['Parti dallo 0 alla freccia',m]],err:[['linea',[m,2*d]],['capovolta',[d,m]]],ern:[[`Tacche in tutto, da 0 a 2: ${2*d}`,`La freccia è alla tacca ${m}`,`Quindi ${F(m,2*d)}`],0]}; }
+     if(rnd()<.5) return {q:`Quanti interi ci sono in ${F(N,d)}, e che frazione avanza?`,k:'misto',a:[w,n,d],vis:['barra',N,d],passi:[[`${N} : ${d} fa, di interi`,w],['Ne avanzano',n]],err:[],ern:[[`${N} : ${d} = ${w}, e ne avanzano ${n}`,`L'avanzo va sopra e gli interi sotto`,`Quindi ${w} e ${F(n,w+d)}`],1]};
+     return {q:`Scrivi ${w} e ${F(n,d)} come una frazione sola.`,k:'frac',a:[N,d],vis:['barra',N,d],passi:[[`${w} ${w>1?'interi sono':'intero è'} ${w} × ${d} =`,w*d],[`${w*d} + ${n} =`,N]],err:[['interi',[w+n,d]]],ern:[[`Interi: ${w}. Parti: ${n}`,`${w} + ${n} = ${w+n}`,`Quindi ${F(w+n,d)}`],1]}; } },
+ { t:'Frazioni equivalenti', m:'barre', d:['Se taglio ogni pezzo in due, la parte colorata cambia?','Che cosa succede ai due numeri?','Trovami altre due frazioni lunghe come questa.'], prova:'Fai due barre lunghe uguali con numeri diversi.',
+   gen(l){ const [n,d]=pr([5,7,10][l-1]),k=ri(2,[3,6,9][l-1]); if(l===3&&rnd()<.5) return {q:`Che numero manca?<br>${F(n*k,d*k)} = ${F(n,'?')}`,k:'num',a:d,vis:['barra',n*k,d*k],passi:[[`Da ${n*k} a ${n} si divide per`,k],[`${d*k} : ${k} =`,d]],err:n*k-n!==d*k-d?[['additivo',d*k-(n*k-n)]]:[],ern:[[`Da ${n*k} a ${n} si toglie ${n*k-n}`,`${d*k} − ${n*k-n} = ${d*k-n*k+n}`,`Manca ${d*k-n*k+n}`],0]};
+     return {q:`Che numero manca?<br>${F(n,d)} = ${F('?',d*k)}`,k:'num',a:n*k,vis:['due',[n,d],[0,d*k]],passi:[[`Da ${d} a ${d*k} si moltiplica per`,k],[`${n} × ${k} =`,n*k]],err:[['additivo',n+d*k-d]],ern:[[`Da ${d} a ${d*k} si aggiunge ${d*k-d}`,`${n} + ${d*k-d} = ${n+d*k-d}`,`Manca ${n+d*k-d}`],0]}; } },
+ { t:'Semplificare', m:'barre', d:['C\'è un numero che divide tutti e due?','Come fai a capire che non si può andare oltre?','Dopo aver semplificato, la barra è cambiata?'], prova:'Costruisci 6/8. Poi trova la frazione con i numeri più piccoli che è lunga uguale.',
+   gen(l){ const [n,d]=pr([5,8,11][l-1]),k=[pick([2,3,5]),pick([2,3,4,5,6]),pick([4,6,8,9,12])][l-1]; const N=n*k,D=d*k; return {q:`Riduci ${F(N,D)} ai minimi termini.`,k:'frac',a:[n,d],rid:1,vis:['barra',N,D],passi:[[`Il numero più grande che divide ${N} e ${D}`,k],[`${N} : ${k} =`,n],[`${D} : ${k} =`,d]],err:n>1?[['sottrae',[N-(N-1),D-(N-1)]],['sottrae',[N-k,D-k]]]:[],ern:N-k>0&&(N-k)*d!==(D-k)*n?[[`Il numero ${k} va bene per tutti e due`,`${N} − ${k} = ${N-k} e ${D} − ${k} = ${D-k}`,`Quindi ${F(N-k,D-k)}`],1]:null}; } },
+ { t:'Confrontare', m:'barre', d:['Preferisci un terzo o un quarto della stessa torta?','Quando basta guardare i numeri sopra?','E se sono diversi sia sopra sia sotto?'], prova:'Metti in una barra 3/4 e nell\'altra 4/5. Qual è più lunga? Di quanto?',
+   gen(l){ let a,b,c,d,co='confronto'; if(l===1){ if(rnd()<.6){ a=c=ri(1,4); b=ri(a+1,9); do d=ri(a+1,10); while(d===b); co='denominatore'; } else { b=d=ri(4,10); a=ri(1,b-1); do c=ri(1,b-1); while(c===a); } } else if(l===3&&rnd()<.2){ [a,b]=pr(7); const k=ri(2,5); c=a*k; d=b*k; } else do{ [a,b]=pr(l<3?6:10); [c,d]=pr(l<3?8:12); }while(b===d||a*d===b*c||l===3&&Math.abs(a/b-c/d)>.18);
+     const s=a*d>b*c?'>':a*d<b*c?'<':'=',L=lcm(b,d); return {q:`Quale segno va in mezzo?<br>${F(a,b)} <span class="buco">?</span> ${F(c,d)}`,k:'cmp',a:s,vis:['due',[a,b],[c,d]],passi:b===d?[[`I pezzi sono uguali. Il numero sopra più grande è`,Math.max(a,c)]]:a===c?[['Il denominatore dei pezzi più grandi è',Math.min(b,d)]]:[['Un denominatore comune',L],[`${a}/${b} diventa, sopra,`,a*L/b],[`${c}/${d} diventa, sopra,`,c*L/d]],err:['<','>','='].filter(x=>x!==s).map(x=>[co,x]),
+       ern:a===c?[[`I numeri sopra sono uguali: ${a}`,`${Math.max(b,d)} è più grande di ${Math.min(b,d)}, quindi quella frazione è più grande`,`${F(a,b)} ${b>d?'>':'<'} ${F(c,d)}`],1]:null}; } },
+ { t:'La frazione di un numero', m:'gruppi', d:['Quanti gruppi uguali devo fare?','Quanto vale un gruppo solo?','Se prendo tutti i gruppi, quanto ottengo?'], prova:'Dividi 20 in 5 gruppi. Quanto fanno 3 gruppi?',
+   gen(l){ let [n,d]=l<2?[1,ri(2,6)]:pr([0,8,12][l-1]); if(l>1&&n<2) n=d>2&&gcd(2,d)<2?2:d-1; const u=ri(2,[6,9,15][l-1]),Q=d*u; return {q:`Quanto fa ${F(n,d)} di ${Q}?`,k:'num',a:u*n,vis:['gruppi',n,d,Q],passi:[[`${Q} : ${d} =`,u],...(n>1?[[`${u} × ${n} =`,u*n]]:[])],err:[...(n>1?[['solodiviso',u]]:[]),...(n>1&&Q%n===0?[['dividesopra',Q/n]]:[])],ern:n>1?[[`${d} gruppi uguali: ${Q} : ${d} = ${u}`,`Una parte vale ${u}, quindi ho finito`,`Risultato: ${u}`],1]:null}; } },
+ { t:'Somme con lo stesso denominatore', m:'somma', d:['I pezzi sono grandi uguale?','2 mele più 3 mele fanno 5 mele. E 2 settimi più 3 settimi?','Perché il numero sotto non cambia?'], prova:'Somma 2/7 e 3/7. Guarda la barra lunga: quanti settimi sono?',
+   gen(l){ const d=ri(l<2?4:5,[8,12,15][l-1]); let a,c,m=l>1&&rnd()<.5; do{ a=ri(1,d-1); c=ri(1,d-1); }while(m?a<=c:l<3?a+c>=d:a+c<=d); const s=m?a-c:a+c,o=m?'−':'+'; return {q:`${F(a,d)} ${o} ${F(c,d)} = ?`,k:'frac',a:[s,d],vis:m?['due',[a,d],[c,d]]:['somma',[a,d],[c,d]],passi:[['Il denominatore resta',d],[`${a} ${o} ${c} =`,s]],err:m?[]:[['sommaden',[s,2*d]]],ern:m?null:[[`Sopra: ${a} + ${c} = ${s}`,`Sotto: ${d} + ${d} = ${2*d}`,`Risultato: ${F(s,2*d)}`],1]}; } },
+ { t:'Somme con denominatori diversi', m:'somma', d:['Posso contare insieme pezzi di misura diversa?','Come li taglio per farli diventare uguali?','Il risultato è più o meno di uno? Prova a stimare prima.'], prova:'Prendi 1/2 e 1/3. In quanti pezzi devi tagliare perché siano tutti uguali?',
+   gen(l){ let a,b,c,d,m=l>1&&rnd()<.45; do{ if(l===1){ [a,b]=pr(5); d=b*ri(2,3); c=ri(1,d-1); } else { [a,b]=pr([0,6,10][l-1]); [c,d]=pr([0,7,12][l-1]); } }while(b===d||gcd(c,d)>1||lcm(b,d)>[15,42,72][l-1]||l<2&&a*d+c*b>=b*d||m&&a*d<=c*b); const L=lcm(b,d),x=a*L/b,y=c*L/d,s=m?x-y:x+y,o=m?'−':'+';
+     return {q:`${F(a,b)} ${o} ${F(c,d)} = ?`,k:'frac',a:[s,L],vis:m?['due',[a,b],[c,d]]:['somma',[a,b],[c,d]],passi:[['Un denominatore comune',L],[`${a}/${b} diventa, sopra,`,x],[`${c}/${d} diventa, sopra,`,y],[`${x} ${o} ${y} =`,s]],err:[...(m?(a>c&&b>d?[['sommaden',[a-c,b-d]]]:[]):[['sommaden',[a+c,b+d]]]),...(m?(a>c?[['numeratori',[a-c,L]]]:[]):[['numeratori',[a+c,L]]])],
+       ern:m?null:pick([[[`Sopra: ${a} + ${c} = ${a+c}`,`Sotto: ${b} + ${d} = ${b+d}`,`Risultato: ${F(a+c,b+d)}`],1],[[`Denominatore comune: ${L}`,`Le frazioni diventano ${F(a,L)} e ${F(c,L)}`,`${a} + ${c} = ${a+c}, quindi ${F(a+c,L)}`],1]])}; } },
+ { t:'Moltiplicare', m:'area', d:['Metà di un mezzo quanto fa?','Il risultato è più grande o più piccolo di quello da cui parti? Perché?','Dove vedi il risultato nel rettangolo?'], prova:'Colora 1/2 da una parte e 1/3 dall\'altra. Quanti quadretti sono colorati due volte?',
+   gen(l){ if(l===1){ const [n,d]=pr(8,3),k=ri(2,5); return {q:`${k} × ${F(n,d)} = ?`,k:'frac',a:[k*n,d],vis:['barra',n,d],passi:[['I pezzi restano',d],[`${k} × ${n} =`,k*n]],err:[['ancheden',[k*n,k*d]]],ern:[[`Sopra: ${k} × ${n} = ${k*n}`,`Sotto: ${k} × ${d} = ${k*d}`,`Risultato: ${F(k*n,k*d)}`],1]}; }
+     const [a,b]=pr([0,6,9][l-1]),[c,d]=pr([0,6,10][l-1]); return {q:`${F(a,b)} × ${F(c,d)} = ?`,k:'frac',a:[a*c,b*d],vis:['area',[a,b],[c,d]],passi:[[`Sopra: ${a} × ${c} =`,a*c],[`Sotto: ${b} × ${d} =`,b*d]],err:[['croce',[a*d,b*c]],['somma',[a*d+c*b,b*d]]],ern:a*d*d*b!==a*c*b*c?[[`Moltiplico in croce`,`${a} × ${d} = ${a*d} e ${b} × ${c} = ${b*c}`,`Risultato: ${F(a*d,b*c)}`],0]:null}; } },
+ { t:'Dividere', m:'quante', d:['Quante mezze torte ci sono in 3 torte?','Perché dividendo per un mezzo il numero diventa più grande?','Quante volte la barra corta sta in quella lunga?'], prova:'Fai la prima barra lunga 3/4 e la seconda 1/8. Quante volte ci sta?',
+   gen(l){ if(l===1){ if(rnd()<.5){ const k=ri(2,6),d=ri(2,6); return {q:`${k} : ${F(1,d)} = ?`,k:'num',a:k*d,vis:['quante',[k,1],[1,d]],passi:[[`In 1 intero, pezzi da un ${['','','mezzo','terzo','quarto','quinto','sesto'][d]} ce ne sono`,d],[`In ${k} interi: ${k} × ${d} =`,k*d]],err:k%d===0?[['noncapovolta',k/d]]:[],ern:[[`${k} : ${F(1,d)}`,`È come fare ${k} : ${d}`,`Risultato: ${F(k,d)}`],1]}; }
+       const [n,d]=pr(7),k=ri(2,5); return {q:`${F(n,d)} : ${k} = ?`,k:'frac',a:[n,d*k],vis:['barra',n,d],passi:[[`${k} capovolto è 1 fratto`,k],[`Sopra: ${n} × 1 =`,n],[`Sotto: ${d} × ${k} =`,d*k]],err:[['noncapovolta',[n*k,d]]],ern:[[`Prendo ${F(n,d)}`,`Sopra: ${n} × ${k} = ${n*k}`,`Risultato: ${F(n*k,d)}`],1]}; }
+     let a,b,c,d; do{ [a,b]=pr([0,6,10][l-1]); [c,d]=pr([0,6,10][l-1]); }while(a*d===b*c); return {q:`${F(a,b)} : ${F(c,d)} = ?`,k:'frac',a:[a*d,b*c],vis:['quante',[a,b],[c,d]],passi:[['La seconda, capovolta: sopra',d],['E sotto',c],[`Sopra: ${a} × ${d} =`,a*d],[`Sotto: ${b} × ${c} =`,b*c]],err:[['noncapovolta',[a*c,b*d]],['prima',[b*c,a*d]]],ern:pick([[[`Cambio : in ×`,`Lascio ${F(c,d)} com'è`,`Risultato: ${F(a*c,b*d)}`],1],[[`Cambio : in ×`,`Capovolgo la prima: ${F(b,a)}`,`${F(b,a)} × ${F(c,d)} = ${F(b*c,a*d)}`],1]])}; } },
+ { t:'Problemi con le frazioni', m:'gruppi', d:['Che cosa sai già? Che cosa ti chiede?','Il numero che conosci è il totale o è una parte?','Prima di calcolare: il risultato sarà più grande o più piccolo?'], prova:'Fai un disegno con i gruppi. Quale gruppo conosci già?',
+   gen(l){ let [n,d]=pr([5,7,9][l-1],3); const u=ri(2,[6,9,12][l-1]),Q=d*u,w=pick(NOMI),X=pick([['pagine','Un libro ha','ne ha lette','le restano da leggere'],['euro','Una paghetta è di','ne ha spesi','le restano'],['km','Una gita è di','ne ha fatti','mancano all\'arrivo'],['caramelle','Un sacchetto contiene','ne ha mangiate','restano']]);
+     if(l===1) return {q:`${X[1]} ${Q} ${X[0]}. ${w} ${X[2]} ${F(n,d)}. ${['euro','km'].includes(X[0])?'Quanti':'Quante'} ${X[0]} sono?`,k:'num',a:u*n,u:X[0],vis:['gruppi',n,d,Q],passi:[[`Una parte: ${Q} : ${d} =`,u],[`${n} ${n>1?'parti':'parte'}: ${u} × ${n} =`,u*n]],err:n>1?[['solodiviso',u]]:[],ern:n>1?[[`${Q} : ${d} = ${u}`,`${w} ${X[2]} ${u}`,`Risposta: ${u}`],1]:null};
+     if(l===2) return {q:`${X[1]} ${Q} ${X[0]}. ${w} ${X[2]} ${F(n,d)}. ${['euro','km'].includes(X[0])?'Quanti':'Quante'} ne restano?`,k:'num',a:Q-u*n,u:X[0],vis:['gruppi',n,d,Q],passi:[[`Una parte: ${Q} : ${d} =`,u],[`${n} ${n>1?'parti':'parte'}: ${u} × ${n} =`,u*n],[`${Q} − ${u*n} =`,Q-u*n]],err:u*n!==Q-u*n?[['usato',u*n]]:[],ern:u*n!==Q-u*n?[[`${Q} : ${d} = ${u}`,`${u} × ${n} = ${u*n}`,`Ne restano ${u*n}`],2]:null};
+     if(n<2) n=2,d=d%2?d:d+1; const T=d*u; if(rnd()<.6) return {q:`${w} ha fatto ${n*u} km. Sono ${F(n,d)} di tutta la strada. Quanto è lunga la strada?`,k:'num',a:T,u:'km',vis:['gruppi',n,d,T],passi:[[`${n} parti sono ${n*u} km. Una parte: ${n*u} : ${n} =`,u],[`Tutte le ${d} parti: ${u} × ${d} =`,T]],err:[...(n*u*n%d===0?[['diretto',n*u*n/d]]:[]),['solodiviso',u]],ern:[[`${n*u} : ${n} = ${u}: è una parte`,`La strada è fatta di ${n} parti`,`${u} × ${n} = ${u*n} km`],1]};
+     let a,b,c,e; do{ [a,b]=pr(5); [c,e]=pr(6); }while(b===e||a*e+c*b>=b*e); const L=lcm(b,e),x=a*L/b,y=c*L/e; return {q:`${w} mangia ${F(a,b)} di una torta, il gatto Teorema ${F(c,e)}. Che parte resta?`,k:'frac',a:[L-x-y,L],vis:['somma',[a,b],[c,e]],passi:[['Un denominatore comune',L],['Parti mangiate in tutto',x+y],[`${L} − ${x+y} =`,L-x-y]],err:[['usato',[x+y,L]],['sommaden',[a+c,b+e]]],ern:[[`${F(a,b)} + ${F(c,e)} = ${F(x+y,L)}`,`Questa è la parte mangiata`,`Quindi resta ${F(x+y,L)}`],2]}; } }
+];
+/* ---- disegni della lezione ---- */
+const LC=['#0d9488','#ea580c'];
+function lzBarre(rows,opt={}){ // rows: [n,d,colore,etichetta]
+  const mx=Math.max(1,...rows.map(r=>Math.ceil(r[0]/r[1]-1e-9))), U=Math.min(520,520/Math.min(mx,3)), per=Math.max(1,Math.floor(520/U)); let y=8,o='';
+  for(const [n,d,c,lab] of rows){ if(lab){ o+=T(30,y+14,lab,14).replace('text-anchor="middle"','text-anchor="start"'); y+=20; }
+    const un=Math.max(1,Math.ceil(n/d-1e-9)); for(let u=0;u<un;u++){ const x0=30+(u%per)*U,yy=y+Math.floor(u/per)*46; for(let i=0;i<d;i++) o+=`<rect x="${x0+i*U/d}" y="${yy}" width="${U/d}" height="38" fill="${u*d+i<n?c||LC[0]:'#fff'}" stroke="#1f2937" stroke-width="1"/>`; o+=`<rect x="${x0}" y="${yy}" width="${U}" height="38" fill="none" stroke="#1f2937" stroke-width="3"/>`; } y+=Math.ceil(un/per)*46+8; }
+  return `<svg class="lzv" viewBox="0 0 580 ${y}" role="img" aria-label="${opt.lab||'Barre divise in parti uguali'}">${o}</svg>`;
+}
+function lzVis(v){ if(!v) return ''; const [t,a,b,c]=v;
+  if(t==='barra') return lzBarre([[a,b]]);
+  if(t==='due') return lzBarre([[a[0],a[1],LC[0]],[b[0],b[1],LC[1]]]);
+  if(t==='somma'){ const w=520; let o='',x=30; const tot=a[0]/a[1]+b[0]/b[1],s=tot>1?w/Math.ceil(tot):w; for(const [[n,d],k] of [[a,LC[0]],[b,LC[1]]]) for(let i=0;i<n;i++){ o+=`<rect x="${x}" y="40" width="${s/d}" height="40" fill="${k}" stroke="#1f2937"/>`; x+=s/d; } for(let u=0;u<Math.ceil(tot-1e-9);u++) o+=`<rect x="${30+u*s}" y="40" width="${s}" height="40" fill="none" stroke="#1f2937" stroke-width="3"/>`+T(30+u*s+s/2,100,u?'secondo intero':'un intero',13); return `<svg class="lzv" viewBox="0 0 580 108" role="img" aria-label="Due frazioni una dopo l'altra">${T(30+a[0]/a[1]*s/2,28,`${a[0]}/${a[1]}`,17,LC[0])}${T(30+a[0]/a[1]*s+b[0]/b[1]*s/2,28,`${b[0]}/${b[1]}`,17,LC[1])}${o}</svg>`; }
+  if(t==='torta') return `<svg class="lzv" viewBox="180 0 240 226" role="img" aria-label="Un cerchio diviso in ${b} parti, ${a} colorate">${[...Array(b)].map((_,i)=>`<path d="${sector(300,113,104,i,b)}" fill="${i<a?LC[0]:'#fff'}" stroke="#1f2937" stroke-width="2.5"/>`).join('')}</svg>`;
+  if(t==='punti'){ const cw=Math.min(6,b); return `<svg class="lzv" viewBox="0 0 580 ${Math.ceil(b/cw)*52+8}" role="img" aria-label="${b} palline, ${a} colorate">${[...Array(b)].map((_,i)=>`<circle cx="${290+(i%cw-(cw-1)/2)*62}" cy="${30+Math.floor(i/cw)*52}" r="20" fill="${i<a?LC[0]:'#fff'}" stroke="#1f2937" stroke-width="2.5"/>`).join('')}</svg>`; }
+  if(t==='linea'){ const X=i=>40+i/b*250; return `<svg class="lzv" viewBox="0 0 580 105" role="img" aria-label="Linea dei numeri da 0 a 2 con una freccia"><path d="M40 62h500" stroke="#1f2937" stroke-width="3"/>${[...Array(2*b+1)].map((_,i)=>`<path d="M${X(i)} ${i%b?55:46}v${i%b?14:32}" stroke="#1f2937" stroke-width="${i%b?2:4}"/>${i%b?'':T(X(i),98,i/b,18)}`).join('')}<path d="M${X(a)} 44l-9-20h18z" fill="${LC[1]}"/></svg>`; }
+  if(t==='gruppi'){ const Q=c,u=Q/b,cw=Math.min(b,b>8?5:b>5?4:b),W=540/cw,in_=Math.ceil(Math.sqrt(u*1.6)),r=Math.min(9,(W-26)/in_/2.4),h=Math.ceil(u/in_)*r*2.4+22; return `<svg class="lzv" viewBox="0 0 580 ${Math.ceil(b/cw)*(h+10)+8}" role="img" aria-label="${Q} divisi in ${b} gruppi uguali, ${a} colorati">${[...Array(b)].map((_,g)=>{const x=20+(g%cw)*W,y=6+Math.floor(g/cw)*(h+10);return `<rect x="${x}" y="${y}" width="${W-10}" height="${h}" rx="8" fill="${g<a?'#ccfbf1':'#fff'}" stroke="#1f2937" stroke-width="2"/>${[...Array(u)].map((_,i)=>`<circle cx="${x+(W-10)/2+(i%in_-(Math.min(in_,u)-1)/2)*r*2.4}" cy="${y+11+r+Math.floor(i/in_)*r*2.4}" r="${r}" fill="${g<a?LC[0]:'#94a3b8'}"/>`).join('')}`;}).join('')}</svg>`; }
+  if(t==='area'){ const [n,d]=a,[m,q]=b; let o=''; for(let i=0;i<d;i++)for(let j=0;j<q;j++){ const A=i<n,B=j<m; o+=`<rect x="${170+i*240/d}" y="${8+j*200/q}" width="${240/d}" height="${200/q}" fill="${A&&B?'#115e59':A?'#99f6e4':B?'#fed7aa':'#fff'}" stroke="#1f2937"/>`; } return `<svg class="lzv" viewBox="100 0 380 236" role="img" aria-label="Rettangolo diviso in ${d} colonne e ${q} righe">${o}<rect x="170" y="8" width="240" height="200" fill="none" stroke="#1f2937" stroke-width="3"/>${T(290,228,`${n}/${d}`,16,'#0f766e')}${T(138,112,`${m}/${q}`,16,'#c2410c')}</svg>`; }
+  if(t==='quante'){ const A=a[0]/a[1],B=b[0]/b[1],s=520/Math.max(A,B,1); let o=`<rect x="30" y="10" width="${A*s}" height="36" fill="${LC[0]}" stroke="#1f2937" stroke-width="3"/>`; const n=Math.floor(A/B+1e-9); for(let i=0;i<Math.max(1,Math.ceil(A/B-1e-9))&&i<60;i++) o+=`<rect x="${30+i*B*s}" y="54" width="${B*s}" height="36" fill="${i<n?LC[1]:'#ffedd5'}" stroke="#1f2937"/>`; return `<svg class="lzv" viewBox="0 0 ${Math.max(580,40+Math.ceil(A/B)*B*s)} 96" role="img" aria-label="Quante volte la seconda sta nella prima">${o}</svg>`; }
+  return '';
+}
+/* ---- valutazione ---- */
+function lzValuta(e,x){ // x: {n,d,w,v,s}
+  const I=s=>{ const v=parseNum(String(s??'')); return v; }, eq=(p,q)=>p[0]*q[1]===p[1]*q[0]; let ok=false,code='',nota='',m;
+  if(e.k==='frac'){ const n=I(x.n),d=I(x.d); if(isNaN(n)||isNaN(d)) return {vuoto:1}; if(d<=0||n%1||d%1) return {vuoto:1,msg:'Servono due numeri interi, e sotto non può esserci lo zero.'}; m=[n,d]; const val=eq(m,e.a);
+      if(val&&e.rid&&gcd(n,d)>1) code='parziale'; else if(val){ ok=true; if(!e.rid&&!e.obb&&gcd(n,d)>1) nota='Si può anche semplificare.'; } }
+  else if(e.k==='num'){ m=I(x.v); if(isNaN(m)) return {vuoto:1}; ok=Math.abs(m-e.a)<1e-9; }
+  else if(e.k==='cmp'){ if(!x.s) return {vuoto:1,msg:'Scegli un segno.'}; m=x.s; ok=m===e.a; }
+  else { const w=I(x.w),n=I(x.n),d=I(x.d); if([w,n,d].some(isNaN)||!d) return {vuoto:1}; ok=w===e.a[0]&&n*e.a[2]===d*e.a[1]; if(!ok&&w*d+n===e.a[0]*e.a[2]+e.a[1]&&d===e.a[2]) nota='Il valore è giusto, ma ci sono altri interi da togliere.'; if(!ok&&w===e.a[0]&&d!==e.a[2]) code='interi'; }
+  if(!ok&&!code){ const f=e.err.find(([c,v])=>Array.isArray(v)?Array.isArray(m)&&m[0]===v[0]&&m[1]===v[1]:m===v)||e.err.find(([c,v])=>Array.isArray(v)&&Array.isArray(m)&&eq(m,v)); code=f?f[0]:'altro'; }
+  return {ok,code,nota};
+}
+const lzSol=e=>e.k==='frac'?F(...e.a)+(gcd(...e.a)>1&&!e.obb?` = ${e.a[0]%e.a[1]?F(e.a[0]/gcd(...e.a),e.a[1]/gcd(...e.a)):e.a[0]/e.a[1]}`:''):e.k==='misto'?`${e.a[0]} e ${F(e.a[1],e.a[2])}`:e.k==='cmp'?`<b>${e.a}</b>`:`<b>${nu(e.a)}${e.u?' '+e.u:''}</b>`;
+function lzInput(e,x,set){ const f=(k,l)=>`<input type="text" inputmode="numeric" autocomplete="off" aria-label="${l}" data-k="i${k}" value="${x[k]??''}" oninput="${set}('${k}',this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();document.querySelector('[data-k=go]').click()}">`, fr=`<span class="fr fz in">${f('n','Numeratore')}${f('d','Denominatore')}</span>`;
+  if(e.k==='frac') return fr; if(e.k==='misto') return f('w','Interi')+' <span>e</span> '+fr; if(e.k==='num') return f('v','Risposta')+(e.u?` <span>${e.u}</span>`:'');
+  return `<span class="segni">${['<','=','>'].map(s=>`<button data-k="s${s}" aria-pressed="${x.s===s}" onclick="${set}('s','${s==='<'?'&lt;':s}');this.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===this))">${s==='<'?'&lt;':s==='>'?'&gt;':s}</button>`).join('')}</span>`; }
+/* ---- esercizi da un seme: stesso codice, stessi esercizi ---- */
+function lzEx(g,l,seed){ const s=SEED; SEED=seed>>>0; for(let i=0;i<3;i++) rnd(); let e; try{ e=GR[g].gen(l); }finally{ SEED=s; } return e; }
+/* esercizio numero i di una serie: sempre lo stesso per lo stesso codice, senza doppioni finché ce ne sono */
+function lzSerie(c,g,i,f,liv){ const v=new Set(); let e; for(let j=0;j<=i;j++) for(let k=0;k<25;k++){ e=lzEx(g,liv(j),lzSeme(c,g,j+k*1000,f)); const q=e.q+(e.vis||[]).join(); if(!v.has(q)||k===24){ v.add(q); break; } } return e; }
+const lzSeme=(c,g,i,f)=>Math.imul(Math.imul(c+7,2654435761)^(g*7919+i*104729+f*1299709),48271)>>>0;
+/* ---- stato ---- */
+const LZ=()=>state.lez||(state.lez={chi:'',al:{},comp:[],cur:null});
+const lzAl=()=>{ const z=LZ(); return z.al[z.chi]||(z.al[z.chi]={g:{},diario:[]}); };
+const lzG=g=>{ const a=lzAl(); return a.g[g]||(a.g[g]={ok:0,tot:0,s:0,err:{}}); };
+const FASI=['Da dove partiamo','Capire','Insieme','Da solo','Correggi Ernesto'];
+function apriLezione(){ state.currentTopic='lezione'; drawLezione(); sceneEl.scrollIntoView({block:'start'}); }
+function lzComincia(nome){ const z=LZ(); z.chi=(nome||'').trim().replace(/[<>&"']/g,'').slice(0,20)||'Studente'; lzAl(); z.cur={fase:0,g:0,c:ri(1000,9999),l:1,N:10,dis:true,pro:2,i:0,x:{},tr:0,msg:'',ris:[],ins:false,t0:Date.now(),fatti:{},err:{},dg:null}; lzNuovo(); drawLezione(); }
+function lzNuovo(){ const s=LZ().cur; s.i=0; s.x={}; s.tr=0; s.msg=''; s.ris=[]; s.sol=false; s.ind=false; s.ok=false; s.riga=null; s.fine=false; if(s.fase===0) s.dg={g:2,lo:-1,hi:GR.length,n:0,log:[]}; if(s.fase===1) s.m=lzMod(s.g); if(s.fase===2) s.pp=[]; }
+function lzVai(k,v){ const s=LZ().cur; if(k==='c') s.c=v; else s[k]=v; lzNuovo(); if(k==='g'||k==='fase') s.c=ri(1000,9999); drawLezione(); }
+function lzSet(k,v){ LZ().cur.x[k]=v; }
+const lzLiv=(s,i)=>s.fase===3?Math.min(3,(s.l-1)+Math.ceil((i+1)/s.N*(4-s.l))):s.l;
+function lzCorr(){ const s=LZ().cur; if(s.fase===0) return lzEx(s.dg.g,2,lzSeme(s.c,s.dg.g,s.dg.n,0)); if(s.fase===4){ for(let k=0;k<60;k++){ const e=lzEx(s.g,k<30?s.l:2,lzSeme(s.c,s.g,s.i*31+k,4)); if(e.ern) return e; } } return lzSerie(s.c,s.g,s.i,s.fase,j=>lzLiv(s,j)); }
+/* ---- modelli da muovere ---- */
+function lzMod(g){ const m=GR[g].m; return {t:m,a:m==='quante'?[3,4]:g===3?[6,8]:g===1?[7,4]:m==='area'?[1,2]:m==='somma'?(g===6?[2,7]:[1,2]):[2,3],b:m==='quante'?[1,8]:g===3?[3,4]:m==='area'?[1,3]:m==='somma'?(g===6?[3,7]:[1,3]):[3,4],due:g>1&&m!=='gruppi',Q:21,k:1}; }
+function lzMuovi(w,i,d){ const m=LZ().cur.m; if(w==='Q') m.Q=Math.max(m.a[1],Math.min(60,m.Q+d*m.a[1])); else if(w==='k') m.k=Math.max(1,Math.min(6,m.k+d)); else { m[w][i]=Math.max(i?1:0,Math.min(i?(m.t==='gruppi'?10:20):40,m[w][i]+d)); if(m.t==='gruppi'){ m.a[0]=Math.min(m.a[0],m.a[1]); m.Q=Math.max(1,Math.round(m.Q/m.a[1]))*m.a[1]; } if(m.t==='area') m[w][0]=Math.min(m[w][0],m[w][1]); } snd('tap'); drawLezione(1); }
+function lzModello(s){ const m=s.m,st=(w,i,l)=>`<span class="passo"><button data-k="m${w}${i}-" onclick="lzMuovi('${w}',${i},-1)" aria-label="${l}, meno">−</button><output>${w==='Q'?m.Q:w==='k'?m.k:m[w][i]}</output><button data-k="m${w}${i}+" onclick="lzMuovi('${w}',${i},1)" aria-label="${l}, più">+</button></span>`, fr=(w,l,c)=>`<div class="mf" style="--c:${c}"><b>${l}</b>${st(w,0,'Numero sopra')}<i></i>${st(w,1,'Numero sotto')}</div>`, [a,b]=m.a,[c,d]=m.b; let v,t='';
+  if(m.t==='gruppi'){ v=lzVis(['gruppi',a,b,m.Q]); t=`${m.Q} diviso in ${b} gruppi uguali: ${m.Q/b} per gruppo. I ${a} gruppi colorati fanno <b>${m.Q/b*a}</b>.`; return `${v}<p class="dice">${t}</p><div class="mfs">${fr('a','Frazione',LC[0])}<div class="mf" style="--c:#64748b"><b>In tutto</b>${st('Q',0,'Totale')}</div></div>`; }
+  if(m.t==='area'){ v=lzVis(['area',m.a,m.b]); t=`I quadretti scuri sono ${a*c} su ${b*d}: ${F(a,b)} di ${F(c,d)} è ${F(a*c,b*d)}`; }
+  else if(m.t==='quante'){ v=a&&c&&a*d/(b*c)<=60?lzVis(['quante',m.a,m.b]):'<p class="dice">Scegli numeri diversi da zero e non troppo lontani.</p>'; const q=a*d/(b*c); t=c&&a?`La barra arancione sta in quella verde <b>${a*d%(b*c)?`${Math.floor(q)} volte, più un pezzo`:nu(q)+(q===1?' volta':' volte')}</b>.`:''; }
+  else if(m.t==='somma'){ v=lzVis(['somma',m.a,m.b]); const L=lcm(b,d); t=b===d?`I pezzi sono tutti uguali: si contano insieme. Sono ${a+c} pezzi da un ${b}°: ${F(a+c,b)}`:m.k>1?`Se li taglio tutti in ${L} parti: ${F(a*L/b,L)} più ${F(c*L/d,L)}. Adesso si contano insieme.`:'I pezzi hanno misure diverse: così non si possono contare insieme.'; if(b!==d) t+=` <button class="link" data-k="taglia" onclick="LZ().cur.m.k=${m.k>1?1:2};drawLezione(1)">${m.k>1?'Rimetti com\'era':'Taglia tutto in pezzi uguali'}</button>`; if(b!==d&&m.k>1) v=lzVis(['somma',[a*L/b,L],[c*L/d,L]]); }
+  else { const A=[a*m.k,b*m.k]; v=lzBarre([[A[0],A[1],LC[0],`${A[0]}/${A[1]}`],...(m.due?[[c,d,LC[1],`${c}/${d}`]]:[])]); t=m.due?(a*d===b*c?'Sono lunghe uguali: è la stessa quantità, scritta in due modi.':a*d>b*c?'La verde è più lunga.':'L\'arancione è più lunga.'):a<b?'È meno di un intero.':a===b?'È proprio un intero.':`È più di un intero: ${Math.floor(a/b)} ${Math.floor(a/b)>1?'interi':'intero'}${a%b?` e ${a%b}/${b}`:''}.`; }
+  return `${v}<p class="dice" aria-live="polite">${t}</p><div class="mfs">${fr('a',m.due||m.t!=='barre'?'Verde':'Frazione',LC[0])}${m.due||m.t!=='barre'?fr('b','Arancione',LC[1]):''}${m.t==='barre'?`<div class="mf" style="--c:#64748b"><b>Taglia ogni pezzo in</b>${st('k',0,'Tagli')}</div>`:''}</div>${m.t==='barre'?`<button class="link" data-k="due" onclick="LZ().cur.m.due=!LZ().cur.m.due;drawLezione(1)">${m.due?'Togli la seconda barra':'Aggiungi una seconda barra'}</button>`:''}`; }
+/* ---- risposte ---- */
+function lzVerifica(){ const s=LZ().cur,e=lzCorr(),r=lzValuta(e,s.x); if(r.vuoto){ s.msg=r.msg||'Manca ancora un numero.'; s.tipo=''; drawLezione(1); return; }
+  tempo(); if(r.ok){ s.ok=true; s.tipo='ok'; s.msg='Giusto. '+(r.nota||''); snd('coin'); if(s.fase===3) lzSegna(s,s.tr===0&&!s.sol,''); }
+  else { s.tr++; s.tipo='no'; s.msg=(r.nota||ERR[r.code][1]); s.ult=r.code; s.err[r.code]=(s.err[r.code]||0)+1; const G=lzG(s.fase?s.g:s.dg.g); G.err[r.code]=(G.err[r.code]||0)+1; if(s.fase===0) lzSonda(false,r.code); else if(s.fase===3&&s.tr===1) lzSegna(s,false,r.code); }
+  if(r.ok&&s.fase===0) lzSonda(true,''); save(); drawLezione(1); }
+function lzSegna(s,ok,code){ if(s.ris[s.i]) return; s.ris[s.i]={ok,code}; const G=lzG(s.g); G.tot++; if(ok) G.ok++; const f=s.fatti[s.g]||(s.fatti[s.g]=[0,0]); f[1]++; if(ok) f[0]++; }
+function lzAvanti(){ const s=LZ().cur; s.x={}; s.tr=0; s.msg=''; s.sol=false; s.ind=false; s.ok=false; s.riga=null; s.pp=[]; s.i++; if(s.fase===3&&s.i>=s.N){ s.fine=true; const q=s.ris.filter(r=>r.ok).length/s.N; if(q>=.8&&s.N>=5) lzG(s.g).s=1; } save(); drawLezione(); }
+function lzSonda(ok,code){ const s=LZ().cur,d=s.dg; d.log.push([d.g,ok,code]); if(ok) d.lo=Math.max(d.lo,d.g); else d.hi=Math.min(d.hi,d.g); d.n++; s.x={}; s.tr=0; s.ok=false; s.msg='';
+  if(d.hi-d.lo<=1||d.n>=8){ s.fine=true; d.via=Math.min(GR.length-1,d.lo+1); } else d.g=ok&&d.hi===GR.length?Math.min(GR.length-1,d.g+3):Math.floor((d.lo+d.hi)/2); }
+function lzPasso(i,v){ LZ().cur.pp[i]=v; }
+function lzPassi(){ const s=LZ().cur,e=lzCorr(); let ko=0,vu=0; e.passi.forEach((p,i)=>{ if(i<Math.min(s.pro,e.passi.length-1)) return; const v=parseNum(String(s.pp[i]??'')); if(isNaN(v)) vu++; else if(v!==p[1]) ko++; }); s.chk=true; if(vu){ s.msg='Completa tutte le caselle.'; s.tipo=''; } else if(ko){ s.msg='Quasi. Le caselle arancioni sono da rivedere.'; s.tipo='no'; } else { s.ok=true; s.msg=`Giusto. Il risultato è ${lzSol(e)}`; s.tipo='ok'; snd('coin'); } drawLezione(1); }
+function lzTocca(i){ const s=LZ().cur,e=lzCorr(); if(s.riga==='ok') return; if(i===e.ern[1]){ s.riga='ok'; s.tipo=''; s.msg='Trovato: l\'errore comincia lì. Adesso scrivi il risultato giusto e spiega a Ernesto che cosa è successo.'; } else { s.tipo='no'; s.msg=i<e.ern[1]?'Questa riga è giusta. Guarda più avanti.':'Qui il conto è già sbagliato, ma l\'errore è cominciato prima.'; } drawLezione(1); }
+/* ---- schermata ---- */
+function drawLezione(tieni){
+  const z=LZ(),s=z.cur,f=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.k:null; if(state.currentTopic!=='lezione') return;
+  if(!s){ const al=Object.keys(z.al); sceneEl.innerHTML=`<button class="back-btn" onclick="renderHome()">&larr; Torna alla piazza</button><h2 class="ep-title">Lezione: frazioni</h2><p>Per lavorare in due, sullo stesso schermo: chi studia risponde, chi insegna sceglie il gradino, gli aiuti e quando andare avanti.</p>
+    ${al.length?`<h3>Riprendi con</h3><div class="row">${al.map((n,i)=>`<button class="secondary nome" onclick="lzComincia(Object.keys(LZ().al)[${i}])">${n}</button>`).join('')}</div>`:''}
+    <h3>Nuovo studente</h3><form class="ans" onsubmit="event.preventDefault();lzComincia(document.getElementById('nick').value)"><input id="nick" class="num-input testo" maxlength="20" placeholder="Soprannome" aria-label="Soprannome"><button class="action">Comincia la lezione</button></form><p class="mini">Usa un soprannome, non nome e cognome. I dati restano in questo browser.</p>
+    <h3>Ho un codice</h3><form class="ans" onsubmit="event.preventDefault();lzCodice(document.getElementById('cdl').value)"><input id="cdl" class="num-input testo" placeholder="Per esempio FRA-4-21-1234" aria-label="Codice"><button class="secondary">Usa il codice</button></form><p class="mini" id="cdlm" role="status"></p>`; renderFooter(); return; }
+  const G=GR[s.fase===0&&s.dg&&!s.fine?s.dg.g:s.g]; let b='';
+  if(s.fase===1) b=`<p class="cons">${G.prova}</p>${lzModello(s)}`;
+  else if(s.fine&&s.fase===0){ const v=s.dg.via; b=`<p class="cons">Si parte da qui:</p><h3 class="via">${v+1}. ${GR[v].t}</h3><p>${s.dg.lo>=GR.length-1?'Tutte le domande sono andate bene. Si può lavorare sui problemi più difficili.':'È il primo gradino che oggi ha bisogno di una mano. È un punto di partenza, non un voto.'}</p><button class="action" onclick="LZ().cur.g=${v};lzVai('fase',1)">Cominciamo</button>`; }
+  else if(s.fine){ const ok=s.ris.filter(r=>r.ok).length,q=ok/s.N; b=`<h3 class="via">${ok} su ${s.N} al primo colpo</h3><p>${q>=.8?(s.g<GR.length-1?`Questo gradino regge. Il prossimo è «${GR[s.g+1].t}».`:'Ultimo gradino superato. Ernesto si toglie il cappello. Non ce l\'aveva.'):q>=.5?'Ci siamo quasi: un\'altra serie, magari con il disegno.':'Conviene rifarne qualcuno insieme, con i primi passaggi già pronti.'}</p><div class="row">${q>=.8&&s.g<GR.length-1?`<button class="action" onclick="LZ().cur.g=${s.g+1};lzVai('fase',1)">Vai al prossimo gradino</button>`:q<.5?`<button class="action" onclick="lzVai('fase',2)">Lavoriamo insieme</button>`:''}<button class="${q>=.5&&q<.8?'action':'secondary'}" onclick="lzVai('c',ri(1000,9999))">Un'altra serie</button><button class="secondary" onclick="lzVai('fase',4)">Correggi Ernesto</button></div>`; }
+  else { const e=lzCorr(), dis=s.dis||e.obb||e.vis&&e.vis[0]==='linea';
+    if(s.fase===2){ const pro=Math.min(s.pro,e.passi.length-1); b=`<p class="dom">${e.q}</p>${dis?lzVis(e.vis):''}<ol class="passi">${e.passi.map((p,i)=>`<li>${p[0]} ${i<pro||s.sol?`<b>${p[1]}</b>`:`<input type="text" inputmode="numeric" autocomplete="off" aria-label="${p[0].replace(/<[^>]*>/g,'')}" data-k="p${i}" class="${s.chk&&s.pp[i]&&parseNum(String(s.pp[i]))!==p[1]?'rev':''}" value="${s.pp[i]??''}" oninput="lzPasso(${i},this.value)" onkeydown="if(event.key==='Enter')lzPassi()">`}</li>`).join('')}</ol>`; }
+    else if(s.fase===4) b=`<p class="cons">Ernesto non parla: ha scritto i conti su un tovagliolo. C'è un errore. <b>Tocca la riga in cui comincia.</b></p><div class="tov"><p class="dom">${e.q}</p>${e.ern[0].map((r,i)=>`<button data-k="r${i}" class="${s.riga==='ok'&&i===e.ern[1]?'err':''}" onclick="lzTocca(${i})">${r}</button>`).join('')}</div>${s.riga==='ok'?`${dis?lzVis(e.vis):''}<div class="risp">${lzInput(e,s.x,'lzSet')}</div>`:''}`;
+    else b=`<p class="dom">${e.q}</p>${dis?lzVis(e.vis):''}<div class="risp">${lzInput(e,s.x,'lzSet')}</div>`;
+    if(s.ind&&s.fase!==2) b+=`<div class="hint-box show">Primo passo: ${e.passi[0][0].replace(/ =$/,'')}. Quanto fa?</div>`;
+    if(s.msg) b+=`<div class="feedback ${s.tipo==='ok'?'ok':'retry'}" role="status" style="display:block">${s.msg}</div>`;
+    b+=`<div class="row">${s.ok?`<button class="action" data-k="go" onclick="lzAvanti()">Avanti</button>`:s.fase===2?`<button class="action" data-k="go" onclick="lzPassi()">Controlla i passaggi</button>`:s.fase===4&&s.riga!=='ok'?'':`<button class="action" data-k="go" onclick="lzVerifica()">Controlla</button>`}${s.fase===0?`<button class="secondary" onclick="lzSonda(false,'');drawLezione()">Questo non lo so ancora</button>`:s.ok?'':`<button class="secondary" data-k="ind" onclick="LZ().cur.ind=true;drawLezione(1)">${s.fase===2?'':'Un indizio'}</button>`.replace(/<button[^>]*><\/button>/,'')}</div>`; }
+  const pg=s.fase===3&&!s.fine?`<div class="dots">${[...Array(s.N)].map((_,i)=>`<i class="${s.ris[i]?(s.ris[i].ok?'on':'mezzo'):i===s.i?'now':''}"></i>`).join('')}</div>`:'';
+  sceneEl.innerHTML=`<div class="lz"><button class="back-btn" onclick="renderHome()">&larr; Torna alla piazza</button><div class="lzh"><h2 class="ep-title">${s.fase===0&&!s.fine?'Qualche domanda per cominciare':`${s.g+1}. ${GR[s.g].t}`}</h2><span>${z.chi}</span></div>
+   <div class="fasi" role="tablist">${FASI.map((n,i)=>`<button role="tab" aria-selected="${s.fase===i}" data-k="f${i}" onclick="lzVai('fase',${i})">${n}</button>`).join('')}</div>${pg}<div class="foglio">${b}</div>${lzComandi(s)}</div>`;
+  if(tieni&&f){ const el=sceneEl.querySelector(`[data-k="${f}"]`); if(el) el.focus({preventScroll:true}); } renderFooter();
+}
+function lzComandi(s){ const e=s.fine||s.fase===1?null:lzCorr(), A=lzAl(), errs=Object.entries(s.err).sort((a,b)=>b[1]-a[1]);
+  return `<section class="prof"><button class="apri" data-k="pr" aria-expanded="${s.ins}" onclick="LZ().cur.ins=!LZ().cur.ins;drawLezione(1)">Comandi di chi insegna ${s.ins?'▴':'▾'}</button>${s.ins?`<div>
+   <label>Gradino <select data-k="sg" onchange="lzVai('g',+this.value)" ${s.fase===0?'disabled':''}>${GR.map((g,i)=>`<option value="${i}" ${i===s.g?'selected':''}>${i+1}. ${g.t}${A.g[i]&&A.g[i].s?' ✓':''}</option>`).join('')}</select></label>
+   ${s.fase>1?`<label>Difficoltà <select data-k="sl" onchange="lzVai('l',+this.value)">${['facile','media','alta'].map((n,i)=>`<option value="${i+1}" ${s.l===i+1?'selected':''}>${s.fase===3&&i<2?`da ${n} ad alta`:n}</option>`).join('')}</select></label>`:''}
+   ${s.fase===3?`<label>Esercizi <select data-k="sn" onchange="lzVai('N',+this.value)">${[5,10,15,20,30].map(n=>`<option ${n===s.N?'selected':''}>${n}</option>`).join('')}</select></label>`:''}
+   ${s.fase===2?`<label>Passaggi già pronti <select data-k="sp" onchange="LZ().cur.pro=+this.value;drawLezione(1)">${[0,1,2,3].map(n=>`<option ${n===s.pro?'selected':''}>${n}</option>`).join('')}</select></label>`:''}
+   ${s.fase!==1?`<label class="ck"><input type="checkbox" data-k="cd" ${s.dis?'checked':''} onchange="LZ().cur.dis=this.checked;drawLezione(1)"> Mostra il disegno</label>`:''}
+   ${s.fase===1?`<div class="blocco"><b>Domande da fare a voce</b><ul>${GR[s.g].d.map(x=>`<li>${x}</li>`).join('')}</ul></div>`:''}
+   ${e?`<div class="blocco"><button class="secondary" data-k="so" onclick="LZ().cur.sol=!LZ().cur.sol;drawLezione(1)">${s.sol?'Nascondi':'Mostra'} la soluzione</button>${s.sol?`<p>${e.passi.map(p=>`${p[0]} <b>${p[1]}</b>`).join('<br>')}<br>Risultato: ${lzSol(e)}</p>`:''}${s.tipo==='no'&&s.ult&&s.fase!==2?`<p><b>Che errore è:</b> ${ERR[s.ult][0]}.</p>`:''}</div>`:''}
+   ${errs.length?`<div class="blocco"><b>Errori di oggi</b><ul>${errs.map(([c,n])=>`<li>${ERR[c][0]}: ${n} ${n>1?'volte':'volta'}</li>`).join('')}</ul></div>`:''}
+   ${s.fase>1?`<p class="mini">Codice di questa serie: <b>FRA-${s.fase+1}-${s.g+1}${s.l}-${s.c}</b>. Su un altro schermo mostra gli stessi esercizi.</p>`:''}
+   <details><summary>Compiti</summary><p>I gradini scelti entrano nel «Turno di oggi» del gioco: uno o due esercizi per turno, scritti sui tovaglioli di Ernesto.</p>${GR.map((g,i)=>`<label class="ck"><input type="checkbox" ${LZ().comp.includes(i)?'checked':''} onchange="lzComp(${i},this.checked)"> ${i+1}. ${g.t}</label>`).join('')}<p id="cmpc">${lzCompTxt()}</p></details>
+   <details><summary>Scheda da stampare</summary><p>Esercizi sui gradini scelti, soluzioni su un foglio a parte.</p>${GR.map((g,i)=>`<label class="ck"><input type="checkbox" class="stg" value="${i}" ${i===s.g?'checked':''}> ${i+1}. ${g.t}</label>`).join('')}<label>Esercizi per gradino <select id="stn"><option>6</option><option selected>10</option><option>20</option></select></label><button class="action" onclick="lzStampa()">Prepara e stampa</button><p id="stm" role="status"></p></details>
+   <details><summary>Diario di ${LZ().chi}</summary>${A.diario.length?A.diario.slice().reverse().map(d=>`<div class="voce"><b>${new Date(d.t).toLocaleDateString('it',{day:'numeric',month:'long'})}, ${d.m} min</b><br>${d.f||'Nessuna serie completata'}${d.e?`<br>Errori: ${d.e}`:''}${d.n?`<br>Nota: ${d.n}`:''}</div>`).join(''):'<p>Ancora nessuna lezione chiusa.</p>'}</details>
+   <div class="blocco"><label for="nota"><b>Nota per la prossima volta</b></label><textarea id="nota" rows="2" oninput="LZ().cur.nota=this.value">${(s.nota||'').replace(/</g,'&lt;')}</textarea><button class="secondary" onclick="lzChiudi()">Chiudi la lezione e salva nel diario</button></div></div>`:''}</section>`; }
+const lzCompTxt=()=>LZ().comp.length?`Per il dispositivo del ragazzo, codice compiti: <b>FRA-C-${LZ().comp.map(x=>x+1).join('-')}</b>. Si inserisce nella pagina Lezione.`:'Nessun gradino assegnato.';
+function lzComp(i,on){ const z=LZ(); z.comp=z.comp.filter(x=>x!==i); if(on) z.comp.push(i); z.comp.sort((a,b)=>a-b); save(); document.getElementById('cmpc').innerHTML=lzCompTxt(); }
+function lzChiudi(){ const z=LZ(),s=z.cur; const esc=t=>(t||'').replace(/[<>&]/g,''); lzAl().diario.push({t:Date.now(),m:Math.max(1,Math.min(240,Math.round((Date.now()-s.t0)/6e4))),f:Object.entries(s.fatti).map(([g,[a,b]])=>`${GR[g].t}: ${a} su ${b}`).join('; '),e:Object.entries(s.err).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([c,n])=>`${ERR[c][0].toLowerCase()} (${n})`).join('; '),n:esc(s.nota)}); z.cur=null; save(); drawLezione(); }
+function lzCodice(t){ const m=x=>document.getElementById('cdlm').textContent=x, p=(t||'').trim().toUpperCase().split('-'); if(p[0]==='FRA'&&p[1]==='C'){ const g=[...new Set(p.slice(2).map(Number))].filter(x=>x>=1&&x<=GR.length).map(x=>x-1); if(!g.length) return m('Questo codice non è completo.'); LZ().comp=g; save(); return m('Compiti ricevuti: li trovi nel «Turno di oggi».'); }
+  const f=+p[1]-1,g=+(p[2]||'').slice(0,-1)-1,l=+(p[2]||'').slice(-1),c=+p[3]; if(p[0]!=='FRA'||!(f>=2&&f<=4)||!GR[g]||!(l>=1&&l<=3)||!(c>=1000&&c<=9999)) return m('Questo codice non funziona. Controllalo, per esempio FRA-4-21-1234.'); lzComincia(LZ().chi||'Studente'); const s=LZ().cur; Object.assign(s,{fase:f,g,l}); lzNuovo(); s.c=c; drawLezione(); }
+function lzStampa(){ const gs=[...document.querySelectorAll('.stg:checked')].map(x=>+x.value),n=+document.getElementById('stn').value,c=ri(1000,9999); if(!gs.length){ document.getElementById('stm').textContent='Scegli almeno un gradino.'; return; }
+  let E='',S=''; for(const g of gs){ const ex=[...Array(n)].map((_,i)=>lzSerie(c,g,i,9,j=>Math.min(3,1+Math.floor(j/n*3)))); const vuoto=e=>e.k==='cmp'?'':e.k==='frac'?`<span class="vuoto"></span>`:'<span class="riga"></span>'; E+=`<h3>${g+1}. ${GR[g].t}</h3><ol>${ex.map(e=>`<li>${e.q.replace(/<span class="buco">\?<\/span>/,'<span class="buco">&nbsp;</span>')}${e.obb||e.vis[0]==='linea'?lzVis(e.vis):''} ${vuoto(e)}</li>`).join('')}</ol>`; S+=`<h3>${g+1}. ${GR[g].t}</h3><ol>${ex.map(e=>`<li>${lzSol(e)}</li>`).join('')}</ol>`; }
+  let d=document.getElementById('stampa'); if(!d){ d=document.createElement('div'); d.id='stampa'; document.body.append(d); } d.innerHTML=`<h2>Frazioni</h2><p>Nome ______________________ Data ______________</p>${E}<div class="salto"></div><h2>Soluzioni</h2><p>Scheda ${c}</p><div class="sol">${S}</div>`; document.getElementById('stm').textContent='Se la finestra di stampa non si apre, usa il link di GitHub in un browser.'; try{ window.print(); }catch(e){} }
+/* ---- i compiti dentro il gioco ---- */
+const LEZT={id:'lez',job:'I tovaglioli di Ernesto',title:'Compiti di frazioni',sim:{chapters:GR.map(g=>({title:g.t,rounds:1}))}};
+const topicOf=id=>id==='lez'?LEZT:TOPICS.find(t=>t.id===id);
+function lezRound(g){ const m=mem('lez',g),l=Math.min(3,1+Math.floor(m.ok/3)),s=Math.floor(rnd()*4e9); return {kind:'lez',g,l,s,x:{},who:pick(CLIENTI),ask0:pick(['Ernesto ha scritto un conto su questo tovagliolo. Io devo ancora pulirmi la bocca.','Ho trovato questo sotto il piatto. È il conto o un conto?','Il cameriere mi ha dato un tovagliolo e mi guarda fisso. Che faccio?']),tries:0,mood:''}; }
+function lzSetG(k,v){ const r=simState('turno').round; if(r&&r.x) r.x[k]=v; save(); }
+KINDS.lez={ stage:(r)=>{ const e=lzEx(r.g,r.l,r.s); return `<div class="tov">${`<p class="dom">${e.q}</p>`}${lzVis(e.vis)}</div>`; }, panel:r=>`<div class="risp">${lzInput(lzEx(r.g,r.l,r.s),r.x,'lzSetG')}</div>`, go:'Scrivi sul tovagliolo', on:{},
+  check(r){ const v=lzValuta(lzEx(r.g,r.l,r.s),r.x); if(v.vuoto) return {free:1,msg:v.msg||'Manca ancora un numero.'}; return v.ok?{ok:1,msg:'Giusto! Ernesto piega il tovagliolo a forma di cigno. O di stivale. '+(v.nota||'')}:{mood:'bad',msg:ERR[v.code][1]}; },
+  hint:r=>{ const p=lzEx(r.g,r.l,r.s).passi[0]; return `Primo passo: ${p[0].replace(/ =$/,'')}. Quanto fa?`; }, how:r=>{ const e=lzEx(r.g,r.l,r.s); return [...e.passi.map(p=>`${p[0]} ${p[1]}`),`Risultato: ${lzSol(e)}`]; } };
+
 /* ======================= DATI ======================= */
 const TOPICS = [
   { id:'denaro', job:'Agenzia Tornaconto', title:'Resto e denaro', subtitle:'Un bar senza cassa, una stazione, un luna park. E un turno dentro un distributore automatico.', sim:SIM_RESTO, art:'denaro' },
@@ -1504,6 +1722,7 @@ const state = {
   sim: {},
   piatti: 5
 };
+state.skills.lez={done:0,total:0};
 TOPICS.forEach(t => { state.scenarioIndex[t.id] = 0; state.skills[t.id] = {done:0, total:0}; });
 
 const BADGE_POOL = ['🪙','📊','🧮','🎯','📈','🧩','✅','🔑'];
@@ -1544,7 +1763,7 @@ const ICON={
  misure:`<svg viewBox="140 20 130 185"><g fill="#fbbf24" stroke="#b45309" stroke-width="2"><rect x="150" y="122" width="78" height="38" rx="14"/><path d="M155 150h11v50h-11zM178 150h11v50h-11zM196 150h11v50h-11zM214 150h11v50h-11z"/><path d="M208 130L226 45h16l-10 92z"/><ellipse cx="246" cy="46" rx="20" ry="11"/></g><circle cx="247" cy="43" r="3"/></svg>` };
 function renderHome(){
   state.currentTopic = null;
-  sceneEl.innerHTML = `${cardTurno()}<h2 class="ep-title">Tutti i lavori</h2><div class="home-intro">Tredici posti, nessuno normale. Qui ogni lavoro racconta la sua storia.</div><div class="topic-grid">${TOPICS.map(t=>{
+  sceneEl.innerHTML = `${cardTurno()}<button class="plez" onclick="apriLezione()"><b>Lezione</b><span>Per ripetizioni: si lavora in due, un gradino alla volta. Per ora frazioni.</span></button><h2 class="ep-title">Tutti i lavori</h2><div class="home-intro">Tredici posti, nessuno normale. Qui ogni lavoro racconta la sua storia.</div><div class="topic-grid">${TOPICS.map(t=>{
     const n = t.story ? t.story.episodes.length : t.sim.chapters.length, s = t.story ? state.storyData[t.id] : state.sim[t.id];
     const done = !s ? 0 : s.done && !t.story ? n : Math.min(n, t.story ? s.epIndex : s.ch);
     return `<button class="job" data-t="${t.id}" onclick="openTopic('${t.id}')"><span class="pic ${t.id}">${ICON[t.id]}</span><span class="txt"><b>${t.job}</b><small>${t.title}${t.sim&&state.rank[t.id]?`, ${GRADI[rank(t.id).L].toLowerCase()}`:''}</small>${t.sim&&state.rank[t.id]&&rank(t.id).L<4?`<i class="gr" title="Verso il prossimo grado"><i style="width:${Math.min(100,rank(t.id).p/SERVE*100)}%"></i></i>`:''}<span>${t.subtitle}</span></span><span class="topic-progress">${done===n?'Finito':done||s?`${done} di ${n}`:'Nuovo'}</span></button>`; }).join('')}</div>`;
@@ -1703,7 +1922,7 @@ function showStoryFinale(topic){
 }
 function restartStory(id){ delete state.storyData[id]; openTopic(id); }
 
-function currentTopicObj(){ if(state.currentTopic==='turno') return TURNO; return TOPICS.find(t=>t.id===state.currentTopic); }
+function currentTopicObj(){ if(state.currentTopic==='turno') return TURNO; if(state.currentTopic==='lezione') return {id:'lezione',job:'Lezione',title:'Lezione'}; return TOPICS.find(t=>t.id===state.currentTopic); }
 function showHint(){ document.getElementById('hintBox').classList.add('show'); }
 function feedbackRetry(msg){ const f=document.getElementById('feedback'); f.className='feedback retry'; f.textContent=msg; }
 

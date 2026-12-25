@@ -32,10 +32,18 @@ Funziona nel browser, su computer, tablet e telefono. Non c'è niente da install
 - Un errore ha conseguenze buffe e rimediabili. Non ci sono conti alla rovescia e saltare un giorno non fa perdere niente.
 - Gli indizi sono sempre disponibili. Dopo tre errori compare la soluzione passo per passo.
 
+## Lezione (in prova: frazioni)
+
+Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Undici gradini, dal riconoscere una frazione ai problemi, e cinque fasi: da dove partiamo, capire, insieme, da solo, correggi Ernesto.
+
+Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. Un codice mostra gli stessi esercizi su un altro schermo.
+
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`.
+
 ## Dati
 
 I progressi restano nel browser di chi gioca. L'app non invia dati a nessuno. Il pulsante «Progressi» serve a chi accompagna: mostra che cosa è solido, che cosa va ripreso e i minuti degli ultimi sette giorni. Da lì si crea anche il codice per spostare i progressi su un altro dispositivo.
 
 ## Per chi modifica
 
-Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
+Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR`, la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
