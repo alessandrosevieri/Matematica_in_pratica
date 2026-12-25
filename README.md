@@ -34,7 +34,7 @@ Funziona nel browser, su computer, tablet e telefono. Non c'è niente da install
 
 ## Lezione
 
-Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Quindici argomenti, 121 gradini in tutto:
+Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Diciassette argomenti, 149 gradini in tutto:
 
 | Sigla | Argomento | Gradini |
 |---|---|---|
@@ -48,7 +48,9 @@ Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo
 | NEG | Numeri negativi | 7 |
 | ORE | Orari e durate | 6 |
 | DAT | Dati e medie | 6 |
+| DTG | Tabelle, grafici, indagini | 13 |
 | PRB | Probabilità | 6 |
+| PRV | Probabilità, passo per passo | 15 |
 | EQU | Equazioni | 6 |
 | MUL | Multipli, divisori, potenze | 9 |
 | MIS | Unità di misura | 6 |
@@ -182,6 +184,17 @@ Sette argomenti, 69 gradini.
 | STU | Studiare una funzione | 4 | 12 |
 | MAX | Problemi di massimo e minimo | 4 | 12 |
 
+### Superiori, blocco 10: integrali
+
+Quattro argomenti, 39 gradini.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| PRM | Primitive | 4 | 9 |
+| MTI | Metodi per integrare | 3 | 9 |
+| DFN | Integrale definito e aree | 4 | 11 |
+| API | A che cosa servono gli integrali | 3 | 10 |
+
 ### Superiori: la storia «Interno X»
 
 Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
@@ -203,7 +216,7 @@ Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, s
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`, quella prima della geometria nel ramo `superiori-blocco-5`, quella prima di esponenziali e logaritmi nel ramo `superiori-blocco-6`, quella prima di dati e probabilità nel ramo `superiori-blocco-7`, quella prima dell'analisi nel ramo `superiori-blocco-8`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`, quella prima della geometria nel ramo `superiori-blocco-5`, quella prima di esponenziali e logaritmi nel ramo `superiori-blocco-6`, quella prima di dati e probabilità nel ramo `superiori-blocco-7`, quella prima dell'analisi nel ramo `superiori-blocco-8`, quella prima degli integrali e della probabilità ampliata alle medie nel ramo `superiori-blocco-9`.
 
 ## Dati
 
