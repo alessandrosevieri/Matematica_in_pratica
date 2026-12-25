@@ -155,6 +155,19 @@ Sei argomenti, 68 gradini. I valori dei logaritmi arrotondati sono scritti nel t
 | EQG | Equazioni con i logaritmi | 4 | 11 |
 | MEX | Crescite e cali veri | 4 | 12 |
 
+### Superiori, blocco 8: dati e probabilità
+
+Sei argomenti, 57 gradini. Le probabilità si possono scrivere come frazione o con la virgola, purché il valore sia esatto.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| STA | Riassumere i dati | 4 | 10 |
+| VAR | Quanto sono sparsi | 3 | 10 |
+| COM | Contare i casi | 4 | 10 |
+| PRS | Calcolare la probabilità | 4 | 11 |
+| VAL | Giochi e distribuzioni | 3 | 8 |
+| REL | Due dati insieme | 3 | 8 |
+
 ### Superiori: la storia «Interno X»
 
 Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
@@ -176,7 +189,7 @@ Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, s
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`, quella prima della geometria nel ramo `superiori-blocco-5`, quella prima di esponenziali e logaritmi nel ramo `superiori-blocco-6`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`, quella prima del blocco 4 nel ramo `superiori-blocco-3`, quella prima della trigonometria nel ramo `superiori-blocco-4`, quella prima della geometria nel ramo `superiori-blocco-5`, quella prima di esponenziali e logaritmi nel ramo `superiori-blocco-6`, quella prima di dati e probabilità nel ramo `superiori-blocco-7`.
 
 ## Dati
 
