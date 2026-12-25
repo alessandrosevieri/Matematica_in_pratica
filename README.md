@@ -36,7 +36,18 @@ Funziona nel browser, su computer, tablet e telefono. Non c'è niente da install
 
 Una sezione più sobria per le ripetizioni, da usare in due sullo stesso schermo. Undici gradini, dal riconoscere una frazione ai problemi, e cinque fasi: da dove partiamo, capire, insieme, da solo, correggi Ernesto.
 
-Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. Un codice mostra gli stessi esercizi su un altro schermo.
+Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. 
+
+### I codici
+
+| Codice | Comincia con | A cosa serve |
+|---|---|---|
+| Compiti | `FRA-C` | Chi insegna lo manda al ragazzo, che lo scrive in Lezione, «Ho un codice» |
+| Ritorno | `FRA-R` | Il ragazzo lo manda a chi insegna, che lo incolla in Comandi, Compiti: il riassunto entra nel diario |
+| Serie | `FRA-` e un numero | Mostra gli stessi esercizi su un altro schermo |
+| Progressi | `MIP1` | Sposta tutto su un altro dispositivo, sostituendo quello che c'è |
+
+La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
 La versione con il solo gioco è nel ramo `gioco-senza-lezione`.
 
