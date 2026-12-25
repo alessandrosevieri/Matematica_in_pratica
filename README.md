@@ -85,6 +85,20 @@ Ogni gradino ha tre difficoltà e cinque fasi: da dove partiamo, capire, insieme
 
 Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. 
 
+### Superiori, blocco 3: retta e funzioni
+
+Cinque argomenti, 64 gradini.
+
+| Sigla | Argomento | Sottolezioni | Gradini |
+|---|---|---|---|
+| PIA | Piano cartesiano | 3 | 12 |
+| RET | La retta | 3 | 14 |
+| RTC | Rette a confronto | 3 | 11 |
+| FUN | Funzioni | 5 | 15 |
+| GRA | Grafici che raccontano | 4 | 12 |
+
+In alcuni gradini si risponde toccando il piano: un tocco per un punto, due per una retta. Le frecce servono per aggiustare, o per chi usa la tastiera.
+
 ### Superiori: la storia «Interno X»
 
 Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
@@ -106,7 +120,7 @@ Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, s
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`, quella prima del blocco 3 nel ramo `superiori-storia`.
 
 ## Dati
 
