@@ -85,6 +85,16 @@ Ogni gradino ha tre difficoltà e cinque fasi: da dove partiamo, capire, insieme
 
 Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegna compiti che entrano nel turno del gioco, stampa schede con le soluzioni e tiene un diario. 
 
+### Superiori: la storia «Interno X»
+
+Chi gioca riporta un ombrello in un palazzo e viene eletto amministratore. Otto episodi, tre conti per episodio, una scelta alla fine di ognuno.
+
+- Al secondo errore dello stesso episodio succede un guaio, che si rimedia con un altro conto e lascia un segno nel palazzo.
+- Le scelte cambiano la cassa, la pazienza dei condòmini, alcune battute e il verbale finale.
+- I numeri si rinnovano a ogni partita.
+
+Argomenti: potenze, polinomi, scomposizione, formule, equazioni, disequazioni, sistemi. Conviene giocarla dopo aver visto almeno le equazioni.
+
 ### I codici
 
 | Codice | Comincia con | A cosa serve |
@@ -96,7 +106,7 @@ Chi insegna sceglie gradino, difficoltà e aiuti, vede il tipo di errore, assegn
 
 La spiegazione completa è anche nell'app, alla voce «Come si usano i codici».
 
-La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`.
+La versione con il solo gioco è nel ramo `gioco-senza-lezione`, quella con la sola lezione di frazioni nel ramo `lezione-solo-frazioni`, quella con le sole medie nel ramo `solo-medie`, quella con il primo blocco delle superiori nel ramo `superiori-blocco-1`, quella prima della storia «Interno X» nel ramo `superiori-blocco-2`.
 
 ## Dati
 
@@ -104,4 +114,4 @@ I progressi restano nel browser di chi gioca. L'app non invia dati a nessuno. Il
 
 ## Per chi modifica
 
-Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR` (frazioni) e `LEZ` (gli altri; quelli con `liv:'sup'` sono delle superiori), la storia di zio Gino in `GINO`, l'elenco dei lavori in `TOPICS`.
+Tutto sta in `index.html`, senza librerie esterne. I testi e i numeri dei lavori sono nelle costanti `SIM_...`, i gradini della lezione in `GR` (frazioni) e `LEZ` (gli altri; quelli con `liv:'sup'` sono delle superiori), la storia di zio Gino in `GINO`, quella delle superiori in `COND`, l'elenco dei lavori in `TOPICS`.
